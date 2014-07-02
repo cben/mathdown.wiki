@@ -25,7 +25,10 @@ Multiple syntaxes exist:
 
  5. standalone sub/superscript syntaxes — only [in Pandoc](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts) AFAIK.  Not worth the a separate syntax IMHO.
 
-## Convertors
+TODO: arrange this by goals, not syntaxes.
+TODO: discuss macros.
+
+## Convertor Engines
 
 ### [MultiMarkdown](https://github.com/fletcher/MultiMarkdown/wiki/MultiMarkdown-Syntax-Guide#math-support)
 Double backslashes.
@@ -38,13 +41,18 @@ Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/
 Rather clever single syntax: `$$ ... $$` is display math if on separate lines, inline if on same line;
 `$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math mode.
 
-## Editors
+## Sites / Editors
+
+TODO: Mathoverflow, Retext, ...
 
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
 
 ### [Penflip](https://www.penflip.com/blog/mathjax-integration)
 Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
+
+### [Markx](https://markx.herokuapp.com)
+Dollars, double backslashes.  Buggy, [patch exists](https://github.com/yoavram/markx/pull/47).
 
 ## Testing
 
