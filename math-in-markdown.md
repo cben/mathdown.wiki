@@ -25,17 +25,26 @@ Multiple syntaxes exist:
 
  5. standalone sub/superscript syntaxes — only [in Pandoc](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts) AFAIK.  Not worth the a separate syntax IMHO.
 
-## MultiMarkdown
-https://github.com/fletcher/MultiMarkdown/wiki/MultiMarkdown-Syntax-Guide#math-support
+## Convertors
+
+### [MultiMarkdown](https://github.com/fletcher/MultiMarkdown/wiki/MultiMarkdown-Syntax-Guide#math-support)
 Double backslashes.
 
-## Pandoc
-http://johnmacfarlane.net/pandoc/README.html#math
-http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts
+### [Pandoc](http://johnmacfarlane.net/pandoc/README.html#math)
 
-## kramdown
-http://kramdown.gettalong.org/syntax.html#math-blocks
-Rather clever single syntax: `$$ ... $$` is display math if on separate lines, inline
+Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts): `H~2~O is a liquid.  2^10^ is 1024.`
+
+### [kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks)
+Rather clever single syntax: `$$ ... $$` is display math if on separate lines, inline if on same line;
+`$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math mode.
+
+## Editors
+
+### [Stackedit](https://stackedit.io/#mathjax)
+Dollars.
+
+### [Penflip](https://www.penflip.com/blog/mathjax-integration)
+Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 
 ## Testing
 
