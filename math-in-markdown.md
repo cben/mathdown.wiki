@@ -48,6 +48,10 @@ TODO: Mathoverflow, Retext, ...
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
 
+### [Authorea](https://authorea.com)
+The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
+In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.
+
 ### [Penflip](https://www.penflip.com/blog/mathjax-integration)
 Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 
