@@ -48,7 +48,7 @@ TODO: Mathoverflow, Retext, ...
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
 
-### [Authorea](https://authorea.com)
+### [Authorea](https://authorea.com)  [discussion](https://www.authorea.com/issues/5)
 The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
 In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.
 
