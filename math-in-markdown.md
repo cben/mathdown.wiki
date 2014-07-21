@@ -23,17 +23,32 @@ Multiple syntaxes exist:
  4. naked latex environment `\begin{foo}...\end{foo}`.
     Pro: simple way to include (almost) arbitrary raw latex.
 
- 5. standalone sub/superscript syntaxes — only [in Pandoc](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts) AFAIK.  Not worth the a separate syntax IMHO.
+ 5. standalone sub/superscript outside math — unique to [Pandoc](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts) AFAIK.  Not worth the a separate syntax IMHO.
 
 TODO: arrange this by goals, not syntaxes.
 TODO: discuss macros.
 
 ## Convertor Engines
 
+### LaTeX
+Just a reminder: LaTeX supports `$inline$`, `\(inline\)`, `$$display$$` ([deprecated](https://tex.stackexchange.com/questions/503/why-is-preferable-to)), `\[display\]`.
+Also some environments enter math mode `\begin{equation}...\end{equation}`.
+
+Escaping
+
+Macro definition appear outside math mode but usually affect math.
+
 ### [MultiMarkdown](https://github.com/fletcher/MultiMarkdown/wiki/MultiMarkdown-Syntax-Guide#math-support)
 Double backslashes.
 
 ### [Pandoc](http://johnmacfarlane.net/pandoc/README.html#math)
+By default dollars; optional support for single and/or double backslashes.
+`$...$` constrained by heuristic: [opening dollar not followed by space, closing not followed by number](https://groups.google.com/forum/#!msg/pandoc-discuss/KiyMZn1wFHg/lPUzI8U-KukJ).
+
+Smart enough to parse nested $y = x^2 \hbox{ when $x > 2$}$ as single formula.
+
+Recognizes `\begin{foo}...\end{foo}` without any extra delimiters.
+[Supports macros](http://johnmacfarlane.net/pandoc/README.html#latex-macros) — recognizes `\def...`, `\newcommand...` without any extra delimiters, pre-expands macros for non-latex output formats.
 
 Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts): `H~2~O is a liquid.  2^10^ is 1024.`
 
@@ -41,16 +56,27 @@ Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/
 Rather clever single syntax: `$$ ... $$` is display math if on separate lines, inline if on same line;
 `$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math mode.
 
+### [MathJax](http://docs.mathjax.org/en/latest/options/tex2jax.html)
+[Not a converter in itself but powers math in most online apps.]
+
+Configurable delimiters — by default `\(inline\)`, `$$display$$`, `\[display\]`.
+Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
+Supports backslash-escaping to prevent parsing as math.
+
+Recognizes `\begin{foo}...\end{foo}` without any extra delimiters.
+Supports macros — recognizes `\def...`, `\newcommand...` without any extra delimiters.
+
 ## Sites / Editors
+To a large degree these rely on one of the above converters for math support.
 
 TODO: Mathoverflow, Retext, ...
 
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
 
-### [Authorea](https://authorea.com)  [discussion](https://www.authorea.com/issues/5)
+### [Authorea](https://authorea.com)
 The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
-In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.
+In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.  [discussion](https://www.authorea.com/issues/5)
 
 ### [Penflip](https://www.penflip.com/blog/mathjax-integration)
 Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
