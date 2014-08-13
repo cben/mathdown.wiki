@@ -93,5 +93,10 @@ Only Maruku (Math-Enabled) recognized it as math.
 Testing various syntaxes:
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=Inline%3A+%24dollar+%5Csqrt%7Bx%7D%24%2C+%5C(single+backslash+%5Csqrt%7Bx%7D%5C)%2C+%5C%5C(double+backslash+%5Csqrt%7Bx%7D%5C%5C).%0A%0ADisplay%3A+%24%24double+dollar+%5Csqrt%7Bx%7D%24%24%2C+%5C%5Bsingle+backslash+%5Csqrt%7Bx%7D%5C%5D%2C+%5C%5C%5Bdouble+backslash+%5Csqrt%7Bx%7D%5C%5C%5D.%0A
 
+---
 
-## Pandoc
+## Appendix: notable non-markdown tools
+
+  - [Jemdoc](http://jemdoc.jaboc.net/latex.html) (you probably want its [MathJax variant](https://github.com/wsshin/jemdoc_mathjax)): `$inline$` and `\(display\)`.
+
+    > Yes, round brackets instead of square brackets---this is to avoid a conflict with ordinary square brackets that are escaped to avoid being a link.  Sorry.
