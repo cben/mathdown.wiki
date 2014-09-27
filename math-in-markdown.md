@@ -66,6 +66,9 @@ Supports backslash-escaping to prevent parsing as math.
 Recognizes `\begin{foo}...\end{foo}` without any extra delimiters.
 Supports macros — recognizes `\def...`, `\newcommand...` without any extra delimiters.
 
+### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
+Dollars. (although their MathJax config also allows `\(` and `\[`?)
+
 ## Sites / Editors
 To a large degree these rely on one of the above converters for math support.
 
@@ -83,9 +86,6 @@ Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 
 ### [Markx](https://markx.herokuapp.com)
 Dollars, double backslashes.  Buggy, [patch exists](https://github.com/yoavram/markx/pull/47).
-
-### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
-Dollars. (although their MathJax config also allows `\(` and `\[`?)
 
 ## Testing
 
