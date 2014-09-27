@@ -84,6 +84,9 @@ Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 ### [Markx](https://markx.herokuapp.com)
 Dollars, double backslashes.  Buggy, [patch exists](https://github.com/yoavram/markx/pull/47).
 
+### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
+Dollars. (although their MathJax config also allows `\(` and `\[`?)
+
 ## Testing
 
 Testing `It costs between $10 and $20.`:
