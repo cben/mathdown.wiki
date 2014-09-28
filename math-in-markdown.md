@@ -1,10 +1,9 @@
 # Survey of syntaxes for math in markdown
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
-If you're adding math support to your markdown tool, I have one plea: *please* consider supporting [a subset of] standard LaTeX delimiters before inventing your own.
+If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
 
 I'm taking for granted that the content of the math fragments is LaTeX syntax.  Arguably syntaxes like AsciiMath (MMD used to do this), are a better match for Markdown's philosophy, but most people who care about non-trivial math support already know [some] LaTeX syntax (which is why MMD 3 switched to LaTeX).
-For output to other formats, notably HTML, you can only hope to support a subset of the syntax)
 
 Multiple syntaxes exist:
  1. dollars: `$inline$` and `$$display$$`.
@@ -87,6 +86,9 @@ Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 ### [Markx](https://markx.herokuapp.com)
 Dollars, double backslashes.  Buggy, [patch exists](https://github.com/yoavram/markx/pull/47).
 
+### Beegit
+Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]` as well as `\begin{foo}...\end{foo}`.
+
 ## Testing
 
 Testing `It costs between $10 and $20.`:
@@ -95,6 +97,12 @@ Only Maruku (Math-Enabled) recognized it as math.
 
 Testing various syntaxes:
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=Inline%3A+%24dollar+%5Csqrt%7Bx%7D%24%2C+%5C(single+backslash+%5Csqrt%7Bx%7D%5C)%2C+%5C%5C(double+backslash+%5Csqrt%7Bx%7D%5C%5C).%0A%0ADisplay%3A+%24%24double+dollar+%5Csqrt%7Bx%7D%24%24%2C+%5C%5Bsingle+backslash+%5Csqrt%7Bx%7D%5C%5D%2C+%5C%5C%5Bdouble+backslash+%5Csqrt%7Bx%7D%5C%5C%5D.%0A
+
+## See also MathType's "Works With..." database
+
+They mention every tool/site under the sun, e.g.
+http://www.dessci.com/en/products/mathtype/works_with.asp#!target=beegit
+although some entries are placeholders, and they don't go into much detail on the exact syntax.
 
 ---
 
