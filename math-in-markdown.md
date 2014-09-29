@@ -96,14 +96,12 @@ Only `$$inline$$` — yep, only inline math in double dollars.
 ### [Logdown](http://logdown.com/demo)
 Weird overloading of literal syntax:
 
-`````
-Display:
-```mathjax
-x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}
-```
-
-Inline: `$a^2 + b^2 = c^2$`.
-`````
+    Display:
+    ```mathjax
+    x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+    ```
+    
+    Inline: `$a^2 + b^2 = c^2$`.
 
 ### Desktop editors
 
