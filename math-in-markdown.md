@@ -74,8 +74,6 @@ To a large degree these rely on one of the above converters for math support.
 
 `$inline$`, `$$display$$`.  Also (undocumented?) recognizes `\begin{foo}...\end{foo}` without any delimiters but only for some environments, e.g. `\begin{equation}` works but `\begin{matrix}` requires surrounding dollars.  Recognizes `\newcommand` and friends inside dollars.
 
-TODO: Retext, ...
-
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
 
@@ -91,6 +89,27 @@ Dollars, double backslashes.  Buggy, [patch exists](https://github.com/yoavram/m
 
 ### Beegit
 Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]` as well as `\begin{foo}...\end{foo}`.
+
+### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
+Only `$$inline$$` — yep, only inline math in double dollars.
+
+### [Logdown](http://logdown.com/demo)
+Weird overloading of literal syntax:
+
+`````
+Display:
+```mathjax
+x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+```
+
+Inline: `$a^2 + b^2 = c^2$`.
+`````
+
+### Desktop editors
+
+#### [Retext when configured for math](http://sourceforge.net/p/retext/wiki/MathJax/)
+Based on [pymarkups](http://pythonhosted.org//Markups/standard_markups.html#markdown-markup).
+`$inline$`, `\(inline\)`, `$$display$$`, `\[display\]` as well as `\begin{foo}...\end{foo}`.
 
 ## Testing
 
