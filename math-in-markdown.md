@@ -46,14 +46,13 @@ By default dollars; optional support for single and/or double backslashes.
 
 Smart enough to parse nested $y = x^2 \hbox{ when $x > 2$}$ as single formula.
 
-Recognizes `\begin{foo}...\end{foo}` without any extra delimiters.
+Recognizes `\begin{foo}...\end{foo}` and `\foo{...}` without any extra delimiters.
 [Supports macros](http://johnmacfarlane.net/pandoc/README.html#latex-macros) — recognizes `\def...`, `\newcommand...` without any extra delimiters, pre-expands macros for non-latex output formats.
 
 Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts): `H~2~O is a liquid.  2^10^ is 1024.`
 
 ### [kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks)
-Rather clever single syntax: `$$ ... $$` is display math if on separate lines, inline if on same line;
-`$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math mode.
+Rather clever single syntax: `$$ ... $$` is display math if alone in a paragraph, inline if on same line with other content; `$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math delimiters.
 
 ### [MathJax](http://docs.mathjax.org/en/latest/options/tex2jax.html)
 [Not a converter in itself but powers math in most online apps.]
@@ -71,7 +70,11 @@ Dollars. (although their MathJax config also allows `\(` and `\[`?)
 ## Sites / Editors
 To a large degree these rely on one of the above converters for math support.
 
-TODO: Mathoverflow, Retext, ...
+## Stack Exchange scientific sites such as mathoverflow, [Physics.SE](https://physics.stackexchange.com/editing-help#latex) and [Mathematics.SE](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
+
+`$inline$`, `$$display$$`.  Also (undocumented?) recognizes `\begin{foo}...\end{foo}` without any delimiters but only for some environments, e.g. `\begin{equation}` works but `\begin{matrix}` requires surrounding dollars.  Recognizes `\newcommand` and friends inside dollars.
+
+TODO: Retext, ...
 
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
