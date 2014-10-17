@@ -97,7 +97,7 @@ Only `$$inline$$` — yep, only inline math in double dollars.
 ### [Instiki](https://golem.ph.utexas.edu/wiki/instiki/show/Syntax)
 `$inline$`, `$$display$$`, `\[display\]`.  The internal math syntax is [itex2MML — has some intentional differeces from TeX](https://golem.ph.utexas.edu/~distler/blog/itex2MMLcommands.html). 
 
-Also supports [theorem-like environments](https://golem.ph.utexas.edu/wiki/instiki/show/Theorems).
+Also supports [theorem-like environments](https://golem.ph.utexas.edu/wiki/instiki/show/Theorems) and references to numbered equations as `(eq:label)` or `\eqref{label}` and embedded SVG as `\begin{svg}<svg...</svg>\end{svg}`.  See https://golem.ph.utexas.edu/wiki/instiki/edit/Sandbox for details.
 
 ### [Logdown](http://logdown.com/demo)
 Weird overloading of literal syntax:
