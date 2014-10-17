@@ -1,4 +1,4 @@
-# Survey of syntaxes for math in markdown
+# Survey of syntaxes for math in markdown #
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
 If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
@@ -27,7 +27,7 @@ Multiple syntaxes exist:
 TODO: arrange this by goals, not syntaxes.
 TODO: discuss macros.
 
-## Convertor Engines
+## Convertor Engines ##
 
 ### LaTeX
 Just a reminder: LaTeX supports `$inline$`, `\(inline\)`, `$$display$$` ([deprecated](https://tex.stackexchange.com/questions/503/why-is-preferable-to)), `\[display\]`.
@@ -67,7 +67,8 @@ Supports macros — recognizes `\def...`, `\newcommand...` without any extra del
 ### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
 Dollars. (although their MathJax config also allows `\(` and `\[`?)
 
-## Sites / Editors
+## Sites / Editors ##
+
 To a large degree these rely on one of the above converters for math support.
 
 ## Stack Exchange scientific sites such as mathoverflow, [Physics.SE](https://physics.stackexchange.com/editing-help#latex) and [Mathematics.SE](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
@@ -93,6 +94,11 @@ Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]`
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.
 
+### [Instiki](https://golem.ph.utexas.edu/wiki/instiki/show/Syntax)
+`$inline$`, `$$display$$`, `\[display\]`.  The internal math syntax is [itex2MML — has some intentional differeces from TeX](https://golem.ph.utexas.edu/~distler/blog/itex2MMLcommands.html). 
+
+Also supports [theorem-like environments](https://golem.ph.utexas.edu/wiki/instiki/show/Theorems).
+
 ### [Logdown](http://logdown.com/demo)
 Weird overloading of literal syntax:
 
@@ -109,7 +115,7 @@ Weird overloading of literal syntax:
 Based on [pymarkups](http://pythonhosted.org//Markups/standard_markups.html#markdown-markup).
 `$inline$`, `\(inline\)`, `$$display$$`, `\[display\]` as well as `\begin{foo}...\end{foo}`.
 
-## Testing
+## Testing ##
 
 Testing `It costs between $10 and $20.`:
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=It+costs+between+%2410+and+%2420.
@@ -118,7 +124,7 @@ Only Maruku (Math-Enabled) recognized it as math.
 Testing various syntaxes:
 http://johnmacfarlane.net/babelmark2/?normalize=1&text=Inline%3A+%24dollar+%5Csqrt%7Bx%7D%24%2C+%5C(single+backslash+%5Csqrt%7Bx%7D%5C)%2C+%5C%5C(double+backslash+%5Csqrt%7Bx%7D%5C%5C).%0A%0ADisplay%3A+%24%24double+dollar+%5Csqrt%7Bx%7D%24%24%2C+%5C%5Bsingle+backslash+%5Csqrt%7Bx%7D%5C%5D%2C+%5C%5C%5Bdouble+backslash+%5Csqrt%7Bx%7D%5C%5C%5D.%0A
 
-## See also MathType's "Works With..." database
+## See also MathType's "Works With..." database ##
 
 They mention every tool/site under the sun, e.g.
 http://www.dessci.com/en/products/mathtype/works_with.asp#!target=beegit
@@ -126,7 +132,7 @@ although some entries are placeholders, and they don't go into much detail on th
 
 ---
 
-## Appendix: notable non-markdown tools
+## Appendix: notable non-markdown tools ##
 
   - [Jemdoc](http://jemdoc.jaboc.net/latex.html) (you probably want its [MathJax variant](https://github.com/wsshin/jemdoc_mathjax)): `$inline$` and `\(display\)`.
 
