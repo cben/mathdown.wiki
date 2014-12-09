@@ -19,10 +19,12 @@ Multiple syntaxes exist:
     Pro: doesn't interfere with escaping parens and brackets (introduced by MultiMarkdown for this reason).
     Con: non-standard, ugly.
 
- 4. naked latex environment `\begin{foo}...\end{foo}`.
+ 4. Literal-based syntaxes.  Their upside is they are interpreted as literal text by engines that don't understand the syntax.  This avoids runaway misformatting due to `_` or `*`.  I'd say this backward compatibility is not that important for *converters* (if you have a math-rich document, you'll not be happy with a converter that merely doesn't choke on it, you want the math to actually render) but a considerable win for *editors*.
+
+ 5. naked latex environment `\begin{foo}...\end{foo}`.
     Pro: simple way to include (almost) arbitrary raw latex.
 
- 5. standalone sub/superscript outside math — unique to [Pandoc](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts) AFAIK.  Not worth the a separate syntax IMHO.
+ 6. standalone sub/superscript outside math — unique to [Pandoc](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts) AFAIK.  Not worth the a separate syntax IMHO.
 
 TODO: arrange this by goals, not syntaxes.
 TODO: discuss macros.
@@ -33,7 +35,7 @@ TODO: discuss macros.
 Just a reminder: LaTeX supports `$inline$`, `\(inline\)`, `$$display$$` ([deprecated](https://tex.stackexchange.com/questions/503/why-is-preferable-to)), `\[display\]`.
 Also some environments enter math mode `\begin{equation}...\end{equation}`.
 
-Escaping
+Escaping these is possible (with occasional complications) via `\$` and [`\backslash` / `\textbackslash`](http://tex.stackexchange.com/q/9363).
 
 Macro definition appear outside math mode but usually affect math.
 
@@ -50,6 +52,30 @@ Recognizes `\begin{foo}...\end{foo}` and `\foo{...}` without any extra delimiter
 [Supports macros](http://johnmacfarlane.net/pandoc/README.html#latex-macros) — recognizes `\def...`, `\newcommand...` without any extra delimiters, pre-expands macros for non-latex output formats.
 
 Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts): `H~2~O is a liquid.  2^10^ is 1024.`
+
+### [Scholdoc](http://scholarlymarkdown.com/Scholarly-Markdown-Guide.html#math) fork of pandoc
+
+[Scholdoc](http://scholdoc.scholarlymarkdown.com/)/[ScholarlyMarkdown](http://scholarlymarkdown.com/) is notable as the most ambitious effort for science-friendly markdown, adding not just math but also numbered references, figures and other stuff...
+
+As for math, it supports same dollar syntaxes as Pandoc, as well as literal-based syntaxes:
+
+  * *Exactly 2* backticks for inline math: ``` ``a+b=c`` ```.  Recall that markdown allows any number of surrounding backticks, to delimit literals containing lesser sequence(s) of backticks.  It's almost backward compatible (usage of 2 backticks is quite rare), and you still can use 3 or more to write non-math literals containing backticks.
+
+  * Fenced literal of `math` "language" for display blocks, also supporting optional label which [can be refernced](http://scholarlymarkdown.com/Scholarly-Markdown-Guide.html#numbered-internal-references):
+
+        ```math #yourmathlabel
+        a + b = c
+        ```
+
+        Can be referenced with [#yourmathlabel] — rendered as 1, or (#yourmathlabel) — rendered as (1).
+
+      * Display math is automatically wraped in `gathered` [`aligned`] environment if it contains `\\` (and `&`) symbols.  If you want to disable this behavior, use the `math_plain` "language".
+
+  * Fenced block of `math_def` "language" for macro definitions (and I presume other stuff legal in latex preamble?) — whereever it appears in the markdown source, it will be parsed first in the output (nice e.g. if you want to use the macro in the document's title):
+
+        ```math_def
+        \newcommand{\foo}{Foo}
+        ```
 
 ### [kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks)
 Rather clever single syntax: `$$ ... $$` is display math if alone in a paragraph, inline if on same line with other content; `$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math delimiters.
@@ -100,14 +126,16 @@ Only `$$inline$$` — yep, only inline math in double dollars.
 Also supports [theorem-like environments](https://golem.ph.utexas.edu/wiki/instiki/show/Theorems) and references to numbered equations as `(eq:label)` or `\eqref{label}` and embedded SVG as `\begin{svg}<svg...</svg>\end{svg}`.  See https://golem.ph.utexas.edu/wiki/instiki/edit/Sandbox for details.
 
 ### [Logdown](http://logdown.com/demo)
-Weird overloading of literal syntax:
+Literal-based syntax:
 
     Display:
     ```mathjax
     x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}
     ```
     
-    Inline: `$a^2 + b^2 = c^2$`.
+    Inline: `$a^2 + b^2 = c^2$`.  AFAICT, there is no way to write a literal starting and ending in dollars that won't be interpreted as math.
+
+This resembles Scholdoc's syntax, but I'd say Scholdoc's is better thought out.
 
 ### Desktop editors
 
