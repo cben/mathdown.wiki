@@ -5,6 +5,8 @@ If you're adding math support to your markdown tool, I have one plea: please con
 
 I'm taking for granted that the content of the math fragments is LaTeX syntax.  Arguably syntaxes like AsciiMath (MMD used to do this), are a better match for Markdown's philosophy, but most people who care about non-trivial math support already know [some] LaTeX syntax (which is why MMD 3 switched to LaTeX).
 
+  * [CoffeeTeX](https://github.com/kasperpeulen/CoffeeTeX) is an intriguing new option, based on a lot of unicode.  It's a superset of latex math, so could be used harmlessly(?) with these proposals.  TODO: take a deeper look.
+
 Multiple syntaxes exist:
  1. dollars: `$inline$` and `$$display$$`.
     Pro: same as LaTeX (`$$` is deprecated TeX syntax but never mind), easiest to write.
