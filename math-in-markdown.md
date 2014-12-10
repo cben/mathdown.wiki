@@ -95,6 +95,11 @@ Supports macros — recognizes `\def...`, `\newcommand...` without any extra del
 ### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
 Dollars. (although their MathJax config also allows `\(` and `\[`?)
 
+### [Softcover](http://manual.softcover.io/book/softcover_markdown#sec-embedded_math)
+Single backslashes.  Supports labels, `\ref` and `\eqref`.
+
+Also [supports but discourages](http://manual.softcover.io/book/softcover_markdown#sec-terrible_math) Leanpub's `{$$}...{/$$}` syntax.
+
 ## Sites / Editors ##
 
 To a large degree these rely on one of the above converters for math support.
@@ -118,6 +123,9 @@ Dollars, double backslashes.  Buggy, [patch exists](https://github.com/yoavram/m
 
 ### Beegit
 Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]` as well as `\begin{foo}...\end{foo}`.
+
+### [Leanpub](https://leanpub.com/help/manual#leanpub-auto-mathematical-equations)
+`{$$}...{/$$}`.  Used for both inline and display (if the math stands alone in a paragraph).
 
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.
