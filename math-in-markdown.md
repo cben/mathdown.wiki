@@ -3,11 +3,12 @@
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
 If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
 
-I'm taking for granted that the content of the math fragments is LaTeX syntax.  Arguably syntaxes like AsciiMath (MMD used to do this), are a better match for Markdown's philosophy, but most people who care about non-trivial math support already know [some] LaTeX syntax (which is why MMD 3 switched to LaTeX).
+I'm taking for granted that the *content* of the math fragments is LaTeX syntax.  Arguably syntaxes like AsciiMath (MMD used to do this), are a better match for Markdown's philosophy, but most people who care about non-trivial math support already know [some] LaTeX syntax (which is why MMD 3 switched to LaTeX).
 
   * [CoffeeTeX](https://github.com/kasperpeulen/CoffeeTeX) is an intriguing new option, based on a lot of unicode.  It's a superset of latex math, so could be used harmlessly(?) with these proposals.  TODO: take a deeper look.
 
 Multiple syntaxes exist:
+
  1. dollars: `$inline$` and `$$display$$`.
     Pro: same as LaTeX (`$$` is deprecated TeX syntax but never mind), easiest to write.
     Con: prone to false positives like `$20` — confusing to users who don't write math.
@@ -82,6 +83,11 @@ As for math, it supports same dollar syntaxes as Pandoc, as well as literal-base
 ### [kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks)
 Rather clever single syntax: `$$ ... $$` is display math if alone in a paragraph, inline if on same line with other content; `$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math delimiters.
 
+### [Hoedown](https://github.com/hoedown/hoedown/blob/master/test/Tests/Math.text)
+With `HOEDOWN_EXT_MATH` (`--math`), supports `\\(inline\\)`, `\\[display\\]`, and Kramdown style `$$dwim$$` syntax automatically interpreted as inline or display.
+With `HOEDOWN_EXT_MATH_EXPLICIT` added (`--math --math-explicit`), also parses `$inline$` and double dollars become `$$always block$$`.
+[I might be wrong, has no docs]
+
 ### [MathJax](http://docs.mathjax.org/en/latest/options/tex2jax.html)
 [Not a converter in itself but powers math in most online apps.]
 
@@ -92,6 +98,8 @@ Supports backslash-escaping to prevent parsing as math.
 Recognizes `\begin{foo}...\end{foo}` without any extra delimiters.
 Supports macros — recognizes `\def...`, `\newcommand...` without any extra delimiters.
 
+Can also support MathML and AsciiMath — depends on configuration. 
+
 ### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
 Dollars. (although their MathJax config also allows `\(` and `\[`?)
 
@@ -100,7 +108,7 @@ Single backslashes.  Supports labels, `\ref` and `\eqref`.
 
 Also [supports but discourages](http://manual.softcover.io/book/softcover_markdown#sec-terrible_math) Leanpub's `{$$}...{/$$}` syntax.
 
-## Sites / Editors ##
+## Sites / Online Editors ##
 
 To a large degree these rely on one of the above converters for math support.
 
@@ -152,6 +160,14 @@ This resembles Scholdoc's syntax, but I'd say Scholdoc's is better thought out.
 #### [Retext when configured for math](http://sourceforge.net/p/retext/wiki/MathJax/)
 Based on [pymarkups](http://pythonhosted.org//Markups/standard_markups.html#markdown-markup).
 `$inline$`, `\(inline\)`, `$$display$$`, `\[display\]` as well as `\begin{foo}...\end{foo}`.
+
+### [MacDown](http://macdown.uranusjr.com/features/)
+Uses Hoedown.  Math support is optional, has 2 modes:
+
+  - `\\(inline\\)`, `\\[display\\]`, `$$dwim$$` (either inline or display depending on context).
+  - `\\(inline\\)`, `\\[display\\]`, `$inline$`, `$$display$$`.
+
+Also documented to support MathML [this simply follows from markdown's *ML pass-through plus MathJax (`TeX-AMS-MML_HTMLorMML` config) rendering MathML even on browsers that don't support it].
 
 ## Testing ##
 
