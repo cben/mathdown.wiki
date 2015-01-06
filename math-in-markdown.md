@@ -129,7 +129,7 @@ In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.  [discuss
 Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 
 ### [Markx](https://markx.herokuapp.com)
-Dollars, double backslashes.  Buggy, [patch exists](https://github.com/yoavram/markx/pull/47).
+Dollars, double backslashes.  Doulble backslashes are buggy, [patch merged](https://github.com/yoavram/markx/pull/47) but not yet deployed (as of 2015-01-06).
 
 ### Beegit
 Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]` as well as `\begin{foo}...\end{foo}`.
