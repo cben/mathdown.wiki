@@ -116,6 +116,8 @@ To a large degree these rely on one of the above converters for math support.
 
 `$inline$`, `$$display$$`.  Also (undocumented?) recognizes `\begin{foo}...\end{foo}` without any delimiters but only for some environments, e.g. `\begin{equation}` works but `\begin{matrix}` requires surrounding dollars.  Recognizes `\newcommand` and friends inside dollars.
 
+  * [Electrical Engineering.SE](https://electronics.stackexchange.com/editing-help#LaTeX) has a weird exception: single `$` does not delimit inline math, `\$...\$` does!?!  (`$$display$$` works as usual.)
+
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
 
