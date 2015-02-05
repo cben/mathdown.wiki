@@ -171,6 +171,13 @@ Uses Hoedown.  Math support is optional, has 2 modes:
 
 Also documented to support MathML [this simply follows from markdown's *ML pass-through plus MathJax (`TeX-AMS-MML_HTMLorMML` config) rendering MathML even on browsers that don't support it].
 
+### [Haroopad](https://github.com/rhiokim/haroopad#enhanced-markdown-syntax)
+Has to be enabled in Preferences (General tab > Enable Mathematics Expression).
+Can choose between `$$$inline$$$` or `$inline$` syntax; either way supports `$$display$$`.
+Also supports pandoc-like `^superscript^`, `~subscript~`.
+
+See also [Korean doc about math](http://pad.haroopress.com/page.html?f=mathematics-expression) and [examples](http://pad.haroopress.com/page.html?f=sample-mathematics).
+
 ## Testing ##
 
 Testing `It costs between $10 and $20.`:
