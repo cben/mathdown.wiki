@@ -1,5 +1,7 @@
 # Survey of syntaxes for math in markdown #
 
+> TODO known missing: Gitbook
+
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
 If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
 
@@ -100,6 +102,13 @@ Supports macros — recognizes `\def...`, `\newcommand...` without any extra del
 
 Can also support MathML and AsciiMath — depends on configuration. 
 
+### [KaTeX](https://khan.github.io/KaTeX/)
+Much faster (and smaller) than MathJax but supports considerably less constructs so far.
+Doesn't yet recognize math by any delimiter, need to call function per math fragment. 
+Notable for outputting stable HTML+CSS+webfont that work on all modern browsers, so can run during conversion and work without javascript on client.  (MathJax 2.5 also has "CommonHTML" output but it's bad quality, only usable as preview; the closest server-side option is MathJax-node outputing SVG.)
+
+Not yet used much with markdown. 
+
 ### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
 Dollars. (although their MathJax config also allows `\(` and `\[`?)
 
@@ -139,6 +148,7 @@ Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]`
 
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.
+Uses KaTeX so fast but less math constructs are supported.
 
 ### [Instiki](https://golem.ph.utexas.edu/wiki/instiki/show/Syntax)
 `$inline$`, `$$display$$`, `\[display\]`.  The internal math syntax is [itex2MML — has some intentional differeces from TeX](https://golem.ph.utexas.edu/~distler/blog/itex2MMLcommands.html). 
