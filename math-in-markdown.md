@@ -181,9 +181,10 @@ See also [Korean doc about math](http://pad.haroopress.com/page.html?f=mathemati
 ### Remarkable
 Didn't find clear documentation of math support.
 [Changelog](http://remarkableapp.net/change_log.md) mentions pandoc-like `^superscript^`, `~subscript~` and new "MathJax support (slightly buggy)".
-Experimentally, supports `$inline$`, `$$display$$`, `\\[display\\]` and `\begin{foo}...\end{foo}`.
+It seems `$inline$`, `$$display$$` are the supported syntaxes.
+All the above work equally in preview, HTML and PDF export and are not confused by chars significant to markdown (like `*`) inside the math.
 
-Things that look like markdown markup e.g. `a*b*c` inside math break math rendering, but not in all cases: `$a*b*c$` and `$$a*b*c$$` work fine, `\\[a*b*c\\]` and `\begin{equation}a*b*c\end{equation}` are broken.  I suppose dollars are intentionally supported, the other 2 are incidental side effect of MathJax running on the full output.
+`\\[display\\]` and `\begin{foo}...\end{foo}` also work (preview and export) but content that look like markdown markup breaks the rendering — I suppose these are incidental side effect of MathJax running on the full output. (I'll report the issue)
 
 ## Testing ##
 
