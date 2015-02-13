@@ -1,6 +1,7 @@
 # Survey of syntaxes for math in markdown #
 
-> TODO known missing: Gitbook
+> TODO known missing: Gitbook (mathjax & katex plugins).
+> TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
 If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
@@ -66,6 +67,8 @@ As for math, it supports same dollar syntaxes as Pandoc, as well as literal-base
 
   * *Exactly 2* backticks for inline math: ``` ``a+b=c`` ```.  Recall that markdown allows any number of surrounding backticks, to delimit literals containing lesser sequence(s) of backticks.  It's almost backward compatible (usage of 2 backticks is quite rare), and you still can use 3 or more to write non-math literals containing backticks.
 
+    The ScholarlyMarkdown use of literal inline delimiters allows for math expressions to prepend numbers, such as ``\approx``5 meters. In contrast, $\approx$5 meters will fail to be recognized as math (as in Pandoc).
+
   * Fenced literal of `math` "language" for display blocks, also supporting optional label which [can be refernced](http://scholarlymarkdown.com/Scholarly-Markdown-Guide.html#numbered-internal-references):
 
         ```math #yourmathlabel
@@ -121,7 +124,7 @@ Also [supports but discourages](http://manual.softcover.io/book/softcover_markdo
 
 To a large degree these rely on one of the above converters for math support.
 
-## Stack Exchange scientific sites such as mathoverflow, [Physics.SE](https://physics.stackexchange.com/editing-help#latex) and [Mathematics.SE](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
+### Stack Exchange scientific sites such as mathoverflow, [Physics.SE](https://physics.stackexchange.com/editing-help#latex) and [Mathematics.SE](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
 
 `$inline$`, `$$display$$`.  Also (undocumented?) recognizes `\begin{foo}...\end{foo}` without any delimiters but only for some environments, e.g. `\begin{equation}` works but `\begin{matrix}` requires surrounding dollars.  Recognizes `\newcommand` and friends inside dollars.
 
@@ -129,6 +132,10 @@ To a large degree these rely on one of the above converters for math support.
 
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.
+
+### [Marxi.co](http://marxi.co/#latex-expression)
+Dollars.
+(Based on Stackedit; uses SVG to store HTML with math in Evernote.)
 
 ### [Authorea](https://authorea.com)
 The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
