@@ -1,6 +1,5 @@
 # Survey of syntaxes for math in markdown #
 
-> TODO known missing: Gitbook (mathjax & katex plugins).
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
@@ -88,6 +87,13 @@ As for math, it supports same dollar syntaxes as Pandoc, as well as literal-base
 ### [kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks)
 Rather clever single syntax: `$$ ... $$` is display math if alone in a paragraph, inline if on same line with other content; `$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math delimiters.
 
+**Criticism:** https://github.com/GitbookIO/kramed/issues/3
+This syntax has no way to express display math in middle of paragragh:
+> That sounds contradictory, but due to the fact that it is accepted to treat mathematics as part of sentences, it totally makes sense for mathematical equations, even display/block mathematics, to be inside a paragraph.
+
+### [kramed](https://github.com/GitbookIO/kramed/blob/master/test/tests/math.text)
+Same as kramdown: dual use of `$$...$$` for inline and display.
+
 ### [Hoedown](https://github.com/hoedown/hoedown/blob/master/test/Tests/Math.text)
 With `HOEDOWN_EXT_MATH` (`--math`), supports `\\(inline\\)`, `\\[display\\]`, and Kramdown style `$$dwim$$` syntax automatically interpreted as inline or display.
 With `HOEDOWN_EXT_MATH_EXPLICIT` added (`--math --math-explicit`), also parses `$inline$` and double dollars become `$$always block$$`.
@@ -152,6 +158,12 @@ Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]`
 
 ### [Leanpub](https://leanpub.com/help/manual#leanpub-auto-mathematical-equations)
 `{$$}...{/$$}`.  Used for both inline and display (if the math stands alone in a paragraph).
+
+### Gitbook
+Math support not clearly documented.  Can come via https://github.com/GitbookIO/plugin-mathjax or https://github.com/GitbookIO/plugin-katex plugins, or possibly now builtin via kramed?
+
+In any case, uses kramdown-style double-duty `$$inline$$` (among other text) and `$$display$$` (alone in paragragh).
+I tried Gitbook's online editor and it seems to treat every line as a paragragh for the purpose of deciding what's display math; not sure if that's specific to it.
 
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.
