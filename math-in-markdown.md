@@ -99,6 +99,19 @@ With `HOEDOWN_EXT_MATH` (`--math`), supports `\\(inline\\)`, `\\[display\\]`, an
 With `HOEDOWN_EXT_MATH_EXPLICIT` added (`--math --math-explicit`), also parses `$inline$` and double dollars become `$$always block$$`.
 [I might be wrong, has no docs]
 
+### [Maruku](https://github.com/bhollis/maruku/blob/master/docs/math.md)
+
+Off by default, math extension has to be [enabled](https://github.com/bhollis/maruku/blob/master/docs/math.md#enabling-the-extension).
+
+`$inline$`, `$$display$$`, `\[display\]`.
+Supports a unique nicer syntax for referencing equations:
+
+    Consider (eq:a):
+
+    $$ \alpha = \beta $$        (a)
+
+(`\label` and `\eqref` also work)
+
 ### [MathJax](http://docs.mathjax.org/en/latest/options/tex2jax.html)
 [Not a converter in itself but powers math in most online apps.]
 
