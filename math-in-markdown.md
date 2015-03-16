@@ -150,11 +150,13 @@ To a large degree these rely on one of the above converters for math support.
   * [Electrical Engineering.SE](https://electronics.stackexchange.com/editing-help#LaTeX) has a weird exception: single `$` does not delimit inline math, `\$...\$` does!?!  (`$$display$$` works as usual.)
 
 ### [Stackedit](https://stackedit.io/#mathjax)
-Dollars.
+Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
+`\begin{foo}...\end{foo}` outside dollars also works.
+Also recognizes `\\\\(inline\\\\)` (yep, that's 4 backslashes) and `\\[display\\]` but I'm not sure they're intentional.
 
-### [Marxi.co](http://marxi.co/#latex-expression)
-Dollars.
-(Based on Stackedit; uses SVG to store HTML with math in Evernote.)
+### [Marxi.co](http://marxi.co/#latex-expression)  (Based on Stackedit; uses SVG to store HTML with math in Evernote.)
+Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
+`\begin{foo}...\end{foo}` outside dollars also works.
 
 ### [Authorea](https://authorea.com)
 The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
