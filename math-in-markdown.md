@@ -180,6 +180,9 @@ Math support not clearly documented.  Can come via https://github.com/GitbookIO/
 In any case, uses kramdown-style double-duty `$$inline$$` (among other text) and `$$display$$` (alone in paragragh).
 I tried Gitbook's online editor and it seems to treat every line as a paragragh for the purpose of deciding what's display math; not sure if that's specific to it.
 
+### [Gingko](https://gingkoapp.com/faq#card364224844d1c4451ba000051)
+Dollars.  (Need to choose "Enable LaTeX" from gear menu)
+
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.
 Uses KaTeX so fast but less math constructs are supported.
