@@ -181,7 +181,9 @@ In any case, uses kramdown-style double-duty `$$inline$$` (among other text) and
 I tried Gitbook's online editor and it seems to treat every line as a paragragh for the purpose of deciding what's display math; not sure if that's specific to it.
 
 ### [Gingko](https://gingkoapp.com/faq#card364224844d1c4451ba000051)
-Dollars.  (Need to choose "Enable LaTeX" from gear menu)
+Dollars.  `$$display math$$` delimiters only recognized at start/end of line (can be combined with markdown constructs e.g. `> - $$quoted listed math$$` but not `text $$math$$.`).  Both kinds of math can be split across lines.
+
+(Need to choose "Enable LaTeX" from gear menu)
 
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.
