@@ -238,6 +238,10 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 ### Atom with [markdown-preview-plus plugin](https://github.com/Galadirith/markdown-preview-plus/blob/master/LATEX.md#syntax)
 `$inline$`, `$$display$$`, `\[display\]`.
 
+### [Texts.io](http://www.texts.io/support/0020/)
+Dollars.  Conversion is Pandoc-powered.
+It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <key>Space</key> and `$$display$$` followed by <key>Enter</key>.
+
 ## Testing ##
 
 Testing `It costs between $10 and $20.`:
