@@ -240,7 +240,7 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 
 ### [Texts.io](http://www.texts.io/support/0020/)
 Dollars.  Conversion is Pandoc-powered.
-It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kdb>Space</kbd> and `$$display$$` followed by <kbd>Enter</kbd>.
+It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$display$$` followed by <kbd>Enter</kbd>.
 
 ## Testing ##
 
