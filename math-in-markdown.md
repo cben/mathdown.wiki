@@ -206,7 +206,13 @@ Literal-based syntax:
 
 This resembles Scholdoc's syntax, but I'd say Scholdoc's is better thought out.
 
-### Desktop editors
+### [Mathdown](https://mathdown.net/?doc=help) by yours truly
+Dollars and backslashes.
+Tries to recognize LaTeX without delimiters like Pandoc but not very robust: `\begin{foo}...\end{foo}`, `\[re]newcommand...}` (greedy till last `}` on the line).
+
+All this only works when the delimiters & math are written on a single line, but I consider that [a bug](https://github.com/cben/CodeMirror-MathJax/issues/3).
+
+## Desktop editors
 
 #### [Retext when configured for math](http://sourceforge.net/p/retext/wiki/MathJax/)
 Based on [pymarkups](http://pythonhosted.org//Markups/standard_markups.html#markdown-markup).
@@ -245,6 +251,11 @@ It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is t
 ### TODO: Typora
 Not sure without trying (don't have a Mac).
 [`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if `$inline$` is supported yet.
+
+### Qute
+Apparently anything MathJax would recognize — dollars, backslashes, some latex constructs without math delimiters...
+
+Qute is no longer developed, but I mention it fondly as its per-paragraph source/rendered toggling was one of the inspirations for Mathdown's in-place formatting and math rendering (the other was Emacs with preview-mode).
 
 
 ## Testing ##
