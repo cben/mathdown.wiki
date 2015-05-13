@@ -158,6 +158,10 @@ Also recognizes `\\\\(inline\\\\)` (yep, that's 4 backslashes) and `\\[display\\
 Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
 `\begin{foo}...\end{foo}` outside dollars also works.
 
+### [SageMathCloud](https://plus.google.com/115360165819500279592/posts/NCsfZzjMDrD)
+Dollars and backslashes.
+Powered by MathJax (with printing powered by pandoc) so also recognizes stuff like `\begin{foo}...\end{foo}` outside math delimiters.
+
 ### [Authorea](https://authorea.com)
 The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
 In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.  [discussion](https://www.authorea.com/issues/5)
@@ -214,7 +218,11 @@ All this only works when the delimiters & math are written on a single line, but
 
 ## Desktop editors
 
-#### [Retext when configured for math](http://sourceforge.net/p/retext/wiki/MathJax/)
+### [R Studio](https://support.rstudio.com/hc/en-us/articles/200486328-Equations-in-R-Markdown)
+Backslashes, dollars, and WordPress-inspired `$latex ...$` and `$$latex ... $$` syntaxes.
+Also supports raw MathML.
+
+### [Retext when configured for math](http://sourceforge.net/p/retext/wiki/MathJax/)
 Based on [pymarkups](http://pythonhosted.org//Markups/standard_markups.html#markdown-markup).
 `$inline$`, `\(inline\)`, `$$display$$`, `\[display\]` as well as `\begin{foo}...\end{foo}`.
 
