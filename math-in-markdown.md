@@ -60,7 +60,7 @@ Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/
 
 ### [Scholdoc](http://scholarlymarkdown.com/Scholarly-Markdown-Guide.html#math) fork of pandoc
 
-[Scholdoc](http://scholdoc.scholarlymarkdown.com/)/[ScholarlyMarkdown](http://scholarlymarkdown.com/) is notable as the most ambitious effort for science-friendly markdown, adding not just math but also numbered references, figures and other stuff...
+[Scholdoc](http://scholdoc.scholarlymarkdown.com/)/[ScholarlyMarkdown](http://scholarlymarkdown.com/) is notable as the most ambitious effort for science-friendly markdown, adding not just math but also numbered references, figures and other stuff.  Note: it's an experiment in progress, ["a stop-gap measure to quickly test out ideas"](https://news.ycombinator.com/item?id=9204352).
 
 As for math, it supports same dollar syntaxes as Pandoc, as well as literal-based syntaxes:
 
@@ -265,6 +265,10 @@ Apparently anything MathJax would recognize — dollars, backslashes, some latex
 
 Qute is no longer developed, but I mention it fondly as its per-paragraph source/rendered toggling was one of the inspirations for Mathdown's in-place formatting and math rendering (the other was Emacs with preview-mode).
 
+## Mobile apps
+
+### [EQ Writer](http://www.eqeditor.com/writer/)
+Double backslashes (powered by MultiMarkdown).
 
 ## Testing ##
 
