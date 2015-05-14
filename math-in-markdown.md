@@ -249,8 +249,11 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 
 `\\[display\\]` and `\begin{foo}...\end{foo}` also work (preview and export) but content that look like markdown markup breaks the rendering — I suppose these are incidental side effect of MathJax running on the full output. (I'll report the issue)
 
-### Atom with [markdown-preview-plus plugin](https://github.com/Galadirith/markdown-preview-plus/blob/master/LATEX.md#syntax)
+### Atom with [markdown-preview-plus][] / [markdown-preview-katex][] plugins
 `$inline$`, `$$display$$`, `\[display\]`.
+
+[markdown-preview-plus]: https://github.com/Galadirith/markdown-preview-plus/blob/v1.4.0/LATEX.md#syntax
+[markdown-preview-katex]: https://github.com/abejfehr/markdown-preview-katex/blob/master/LATEX.md#syntax
 
 ### [Texts.io](http://www.texts.io/support/0020/)
 Dollars.  Conversion is Pandoc-powered.
