@@ -148,6 +148,8 @@ Also [supports but discourages](http://manual.softcover.io/book/softcover_markdo
     display
     $$$
 
+More importantly, the inner syntax is configurable (by passing alternative convertor) but **defaults to [AsciiMath](https://runarberg.github.io/ascii2mathml/), not TeX**!
+
 ### [FSharp.Markdown library](http://tpetricek.github.io/FSharp.Formatting/sideextensions.html)
 `$inline$`, apparently also allows `$$inline$$`(?).
 Has unique syntax for display math with no closing delimiter:
