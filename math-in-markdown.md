@@ -37,7 +37,7 @@ TODO: discuss macros.
 ## Convertor Engines ##
 
 ### LaTeX
-Just a reminder: LaTeX supports `$inline$`, `\(inline\)`, `$$display$$` ([deprecated](https://tex.stackexchange.com/questions/503/why-is-preferable-to)), `\[display\]`.
+Just a reminder: LaTeX itself supports `$inline$`, `\(inline\)`, `$$display$$` ([deprecated](https://tex.stackexchange.com/questions/503/why-is-preferable-to)), `\[display\]`.
 Also some environments enter math mode `\begin{equation}...\end{equation}`.
 
 Escaping these is possible (with occasional complications) via `\$` and [`\backslash` / `\textbackslash`](http://tex.stackexchange.com/q/9363).
@@ -138,6 +138,26 @@ Dollars. (although their MathJax config also allows `\(` and `\[`?)
 Single backslashes.  Supports labels, `\ref` and `\eqref`.
 
 Also [supports but discourages](http://manual.softcover.io/book/softcover_markdown#sec-terrible_math) Leanpub's `{$$}...{/$$}` syntax.
+
+### Markdown-it with [markdown-it-math](https://github.com/runarberg/markdown-it-math) plugin
+[Markdown-it](https://github.com/markdown-it/markdown-it) is JS CommonMark-compatible parser.  markdown-it-math supports configurable delimiters, with some the restriction that block delimiters must stand on their own line; the defaults are notably unique:
+
+    $$inline$$
+
+    $$$
+    display
+    $$$
+
+### [FSharp.Markdown library](http://tpetricek.github.io/FSharp.Formatting/sideextensions.html)
+`$inline$`, apparently also allows `$$inline$$`(?).
+Has unique syntax for display math with no closing delimiter:
+
+    $$$
+    A_{m,n} = \begin{pmatrix}
+      ...
+    \end{pmatrix}
+
+Lots of examples [here](http://www.aleacubase.com/cudalab/cudalab_usage-math_formatting_on_markdown.html).
 
 ## Sites / Online Editors ##
 
