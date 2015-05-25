@@ -240,7 +240,15 @@ All this only works when the delimiters & math are written on a single line, but
 
 ## Desktop editors
 
-### [R Studio](https://support.rstudio.com/hc/en-us/articles/200486328-Equations-in-R-Markdown)
+### R Studio [R Markdown v2](http://rmarkdown.rstudio.com/#embedding-equations)
+Based on Pandoc.
+`$inline$` (without space between the $s and the math), `$$ display $$`.
+Also supports raw MathML (`<math>...</math>`).
+Also `superscript^2^` syntax is mentioned in [v1->v2 migration doc](http://rmarkdown.rstudio.com/authoring_migrating_from_v1.html), so I presume pandoc's `subscript~2~` is also supported.
+
+I didn't test this but I have a suspicion the "no space between $ and math" rule was quoted from [pandoc doc](http://rmarkdown.rstudio.com/authoring_pandoc_markdown.html#math) which is not exactly what pandoc actually implements.
+
+#### [R Markdown v1](https://web.archive.org/web/20140721030657/https://support.rstudio.com/hc/en-us/articles/200486328-Equations-in-R-Markdown)
 Backslashes, dollars, and WordPress-inspired `$latex ...$` and `$$latex ... $$` syntaxes.
 Also supports raw MathML.
 
