@@ -36,9 +36,9 @@ TODO: discuss macros.
 
 ## Convertor Engines ##
 
-### LaTeX
+### reminder: LaTeX
 Just a reminder: LaTeX itself supports `$inline$`, `\(inline\)`, `$$display$$` ([deprecated](https://tex.stackexchange.com/questions/503/why-is-preferable-to)), `\[display\]`.
-Also some environments enter math mode `\begin{equation}...\end{equation}`.
+Also some environments enter math mode e.g. `\begin{equation}...\end{equation}`.
 
 Escaping these is possible (with occasional complications) via `\$` and [`\backslash` / `\textbackslash`](http://tex.stackexchange.com/q/9363).
 
@@ -160,6 +160,11 @@ Has unique syntax for display math with no closing delimiter:
     \end{pmatrix}
 
 Lots of examples [here](http://www.aleacubase.com/cudalab/cudalab_usage-math_formatting_on_markdown.html).
+
+### Python-markdown with [Python-markdown-math extension](https://github.com/mitya57/python-markdown-math#math-delimiters)
+`\(inline\)`, `$$display$$`, `\[display\]`.  `$inline$`. 
+And some support for `\begin{foo}...\end{foo}`.
+`$inline$` disabled by default, but can be enabled by passing enable_dollar_delimiter=True in the extension configuration.
 
 ## Sites / Online Editors ##
 
