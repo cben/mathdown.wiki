@@ -205,6 +205,26 @@ Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]`
 ### [Leanpub](https://leanpub.com/help/manual#leanpub-auto-mathematical-equations)
 `{$$}...{/$$}`.  Used for both inline and display (if the math stands alone in a paragraph).
 
+### Draft [Markua](https://leanpub.com/markua/read) spec
+[Markua](http://markua.com/) is a successor to Leanpub Flavored Markdown but published as a neutral spec; independent implementations are beginning e.g. https://github.com/dshafik/markua.
+
+[Inline math](https://leanpub.com/markua/read#math-span) is represented using `{math: mathml}...{/math: mathml}` and `{math: latex}math here too!{/math: latex}`.  
+There is also the `{$$}...{/$$}` shorthand which uses the default math language (see below).
+
+[Display math](https://leanpub.com/markua/read#math-blocks) is represented using `{math: latex}` or `{math: mathml}` attributes before a code block:
+
+    {math: latex}
+    ```
+    \left|\sum_{i=1}^n a_ib_i\right|
+    \le
+    \left(\sum_{i=1}^n a_i^2\right)^{1/2}
+    \left(\sum_{i=1}^n b_i^2\right)^{1/2}
+    ```
+
+There is also a shorthand — starting a code block with ```` ```math ```` will use the default math language.
+
+The default math language in a Markua document is determined by the value of the `math` attribute which is set in the [metadata](https://leanpub.com/markua/read#settings); if unset it's latex.
+
 ### Gitbook
 Math support not clearly documented.  Can come via https://github.com/GitbookIO/plugin-mathjax or https://github.com/GitbookIO/plugin-katex plugins, or possibly now builtin via kramed?
 
