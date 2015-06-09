@@ -2,6 +2,8 @@
 
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
+> TODO: ikiwiki
+
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
 If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
 
