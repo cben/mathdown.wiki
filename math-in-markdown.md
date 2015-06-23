@@ -298,6 +298,11 @@ Also supports pandoc-like `^superscript^`, `~subscript~`.
 
 See also [Korean doc about math](http://pad.haroopress.com/page.html?f=mathematics-expression) and [examples](http://pad.haroopress.com/page.html?f=sample-mathematics).
 
+### [Uberwriter](https://bazaar.launchpad.net/~w-vollprecht/uberwriter/quickly_trunk/view/head:/help/stump/help.md#L666)
+Uses pandoc for export, so supports `$inline$` (with heuristic of no spaces on inside of the dollars), `$$display$$` and raw `\foo{...}` and `\begin{bar}...\end{bar}`.  Plus standalone `~subscript~` and `^superscript^` syntaxes.
+
+The regular preview doesn't render math, but you can preview an individual formula by right-clicking it (Esc to close).  This only works for dollar(s)-delimited math, not the other syntaxes pandoc recognizes.
+
 ### Remarkable
 Didn't find clear documentation of math support.
 [Changelog](http://remarkableapp.net/change_log.md) mentions pandoc-like `^superscript^`, `~subscript~` and new "MathJax support (slightly buggy)".
