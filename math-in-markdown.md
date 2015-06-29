@@ -357,3 +357,5 @@ although some entries are placeholders, and they don't go into much detail on th
   - [Jemdoc](http://jemdoc.jaboc.net/latex.html) (you probably want its [MathJax variant](https://github.com/wsshin/jemdoc_mathjax)): `$inline$` and `\(display\)`.
 
     > Yes, round brackets instead of square brackets---this is to avoid a conflict with ordinary square brackets that are escaped to avoid being a link.  Sorry.
+
+  - [Mathflowy](https://github.com/thricedotted/mathflowy) chrome extension for math in Workflowy: `\(inline\)`, `\[display\]`.
