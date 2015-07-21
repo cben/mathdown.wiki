@@ -2,7 +2,7 @@
 
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
-> TODO: ikiwiki; [notepag.es](https://github.com/fivesixty/notepages) if it's up again; [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25)
+> TODO: [notepag.es](https://github.com/fivesixty/notepages) if it's up again; [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25)
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
 If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
@@ -132,6 +132,12 @@ Doesn't yet recognize math by any delimiter, need to call function per math frag
 Notable for outputting stable HTML+CSS+webfont that work on all modern browsers, so can run during conversion and work without javascript on client.  (MathJax 2.5 also has "CommonHTML" output but it's bad quality, only usable as preview; the closest server-side option is MathJax-node outputing SVG.)
 
 Not yet used much with markdown. 
+
+### ikiwiki with [mathjax plugin](https://github.com/bk/ikiwiki-plugin-mathjax)
+
+Both display ($$...$$ or \[...\]) and inline ($...$ or \(...\)) math are supported. Just take care that inline math must stay on *one line in your markdown source. A single literal dollar sign in a line does not need to be escaped, but two do.
+
+(alternatively there is a [pandoc plugin](https://ikiwiki.info/plugins/contrib/pandoc/))
 
 ### [Jekyde](https://zohooo.github.io/jekyde/latex.html)
 Dollars. (although their MathJax config also allows `\(` and `\[`?)
