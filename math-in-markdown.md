@@ -174,6 +174,11 @@ Lots of examples [here](http://www.aleacubase.com/cudalab/cudalab_usage-math_for
 And some support for `\begin{foo}...\end{foo}`.
 `$inline$` disabled by default, but can be enabled by passing enable_dollar_delimiter=True in the extension configuration.
 
+### Pelican with [`render_math` plugin](https://github.com/barrysteyn/pelican_plugin-render_math#markdown)
+
+`$inline$` as long as the closing `$` is not preceded by space;
+`$$display$$`; `\begin{foo}...\end{foo}`.
+
 ## Sites / Online Editors ##
 
 To a large degree these rely on one of the above converters for math support.
