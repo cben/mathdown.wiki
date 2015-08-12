@@ -2,7 +2,7 @@
 
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
-> TODO: [notepag.es](https://github.com/fivesixty/notepages) if it's up again; [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25)
+> TODO: [notepag.es](https://github.com/fivesixty/notepages) if it's up again; [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25); **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
 If you're adding math support to your markdown tool, I have one plea: please consider supporting [a subset of] standard LaTeX delimiters before inventing your own.  Also see [discussion on CommonMark](http://talk.commonmark.org/t/mathjax-extension-for-latex-equations/698/4).
@@ -46,8 +46,14 @@ Escaping these is possible (with occasional complications) via `\$` and [`\backs
 
 Macro definition appear outside math mode but usually affect math.
 
-### [MultiMarkdown](https://github.com/fletcher/MultiMarkdown/wiki/MultiMarkdown-Syntax-Guide#math-support)
-Double backslashes.
+### [MultiMarkdown](http://fletcher.github.io/MultiMarkdown-4/math.html)
+MultiMarkdown 2 used ASCIIMathML syntax within (only?) double backslashes.
+
+MultiMarkdown 3 and 4 switched to LaTeX/MathJax syntax, within double backslashes (`\\(inline\\)`, 
+`\\[ display \\]`) as well as dollars ( `$inline$` , `$$display$$`).
+For `$inline$`, in order to be correctly parsed as math, there must not be any space between the $ and the actual math on the inside of the delimiter, and there must be space on the outside.
+
+It also support Pandoc-style superscript (`y^(a+b)^`) and subscript (`x~y,z~`).  The trailing ^ or ~ delimiter is optional in simple cases.
 
 ### [Pandoc](http://johnmacfarlane.net/pandoc/README.html#math)
 By default dollars; optional support for single and/or double backslashes.
@@ -94,7 +100,25 @@ This syntax has no way to express display math in middle of paragragh:
 > That sounds contradictory, but due to the fact that it is accepted to treat mathematics as part of sentences, it totally makes sense for mathematical equations, even display/block mathematics, to be inside a paragraph.
 
 ### [kramed](https://github.com/GitbookIO/kramed/blob/master/test/tests/math.text)
+Fork of marked.
 Same as kramdown: dual use of `$$...$$` for inline and display.
+
+### [supermarked](https://github.com/ForbesLindesay/supermarked#katex)
+Another fork of marked.
+Dollars *within literals*: `` `$inline$`, `$$display$$` `` — but also in literal blocks:
+
+```
+    $inline typesetting but on its own line?$
+
+and:
+
+    $$display$$
+```
+[[source](https://raw.githubusercontent.com/ForbesLindesay/supermarked/master/examples/math.md) ->
+ [output](https://rawgit.com/ForbesLindesay/supermarked/master/examples/math.html)]
+
+(My personal opinion is that this is not such a great idea because it makes it hard to use the dialect to describe its own math syntax — in general it breaks the "literals are never processed" axiom.
+But that applies to some other literal-based syntaxes, and must be weighed against the tool-compatibility benefit...)
 
 ### [Hoedown](https://github.com/hoedown/hoedown/blob/master/test/Tests/Math.text)
 With `HOEDOWN_EXT_MATH` (`--math`), supports `\\(inline\\)`, `\\[display\\]`, and Kramdown style `$$dwim$$` syntax automatically interpreted as inline or display.
@@ -270,6 +294,11 @@ Literal-based syntax:
 
 This resembles Scholdoc's syntax, but I'd say Scholdoc's is better thought out.
 
+### [Editor.md](https://pandao.github.io/editor.md/examples/katex.html)
+Kramdown-style `$$...$$` for both inline and display — centered if alone on the line.
+Also ```` ```math ```` or ```` ```latex ```` or ```` ```katex ```` (all equivalent) literal blocks for display.
+(There are still [some bugs](https://github.com/pandao/editor.md/issues/120) with centering != displaystyle.)
+
 ### [Mathdown](https://mathdown.net/?doc=help) by yours truly
 Dollars and backslashes.
 Tries to recognize LaTeX without delimiters like Pandoc but not very robust: `\begin{foo}...\end{foo}`, `\[re]newcommand...}` (greedy till last `}` on the line).
@@ -334,7 +363,10 @@ It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is t
 
 ### TODO: Typora
 Not sure without trying (don't have a Mac).
-[`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if `$inline$` is supported yet.
+[`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if [`$inline$` is supported yet](https://twitter.com/search?q=typora%20math).
+
+### Emacs with [markdown-mode.el](http://jblevins.org/projects/markdown-mode/) with `markdown-enable-math` turned on
+Highlights (and doesn't parse as markdown) `$..$`, `$$..$$`, or `\[..\]`.  But that's all.
 
 ### Qute
 Apparently anything MathJax would recognize — dollars, backslashes, some latex constructs without math delimiters...
