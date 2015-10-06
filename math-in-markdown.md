@@ -9,7 +9,10 @@
 
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
-> TODO: [notepag.es](https://github.com/fivesixty/notepages) if it's up again; [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25); **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!
+> TODO: [notepag.es](https://github.com/fivesixty/notepages) if it's up again; 
+> [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25); 
+> **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!; 
+> Laverna - still [buggy](https://github.com/Laverna/laverna/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+math).
 
 ----
 
