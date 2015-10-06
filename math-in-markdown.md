@@ -1,8 +1,9 @@
 # Survey of syntaxes for math in markdown #
 
-> ## :pencil2: this is a wiki, everyone is welcome to contribute :pencil2:
->  Github stats say this page has hundreds of visitors, we should be able to do better than me alone :-)
-> Or at least write here TODOs how it could be better...
+> ### :pencil2: this is a wiki, everyone is welcome to contribute :pencil2:
+> [If you don't see an [Edit] button on top, you need to Sign in/up to Github.]
+> Github stats say this page has hundreds of visitors, we should be able to do better than me alone :-)  
+> Or at least write here TODOs how it could be better...   
 
 ----
 
