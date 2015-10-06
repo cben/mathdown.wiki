@@ -357,7 +357,7 @@ The regular preview doesn't render math, but you can preview an individual formu
 
 ### Remarkable
 Didn't find clear documentation of math support.
-[Changelog](http://remarkableapp.net/change_log.md) mentions pandoc-like `^superscript^`, `~subscript~` and new "MathJax support (slightly buggy)".
+[Changelog](https://remarkableapp.github.io/change_log.md) mentions pandoc-like `^superscript^`, `~subscript~` and new "MathJax support (slightly buggy)".
 It seems `$inline$`, `$$display$$` are the supported syntaxes.
 All the above work equally in preview, HTML and PDF export and are not confused by chars significant to markdown (like `*`) inside the math.
 
