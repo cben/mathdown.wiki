@@ -383,6 +383,10 @@ Not sure without trying (don't have a Mac).
 ### Emacs with [markdown-mode.el](http://jblevins.org/projects/markdown-mode/) with `markdown-enable-math` turned on
 Highlights (and doesn't parse as markdown) `$..$`, `$$..$$`, or `\[..\]`.  But that's all.
 
+### Emacs [MGL-PAX](http://melisgl.github.io/mgl-pax-world/mgl-pax-manual.html#toc-7-3-mathjax) lisp doc generator
+[Not sure PAX belongs under "editors" but apparently it's a common lisp markdown docstrings -> HTML generator that runs under Emacs(?)]
+`$inline$`, `$$display$$`.
+
 ### Qute
 Apparently anything MathJax would recognize — dollars, backslashes, some latex constructs without math delimiters...
 
