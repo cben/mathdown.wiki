@@ -314,6 +314,9 @@ Kramdown-style `$$...$$` for both inline and display — centered if alone on th
 Also ```` ```math ```` or ```` ```latex ```` or ```` ```katex ```` (all equivalent) literal blocks for display.
 (There are still [some bugs](https://github.com/pandao/editor.md/issues/120) with centering != displaystyle.)
 
+### MarkdownNotes.com
+`$$inline$$`, `$$$display$$$`.
+
 ### [Mathdown](https://mathdown.net/?doc=help) by yours truly
 Dollars and backslashes.
 Tries to recognize LaTeX without delimiters like Pandoc but not very robust: `\begin{foo}...\end{foo}`, `\[re]newcommand...}` (greedy till last `}` on the line).
