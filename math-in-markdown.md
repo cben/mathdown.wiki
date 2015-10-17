@@ -323,7 +323,12 @@ Tries to recognize LaTeX without delimiters like Pandoc but not very robust: `\b
 
 All this only works when the delimiters & math are written on a single line, but I consider that [a bug](https://github.com/cben/CodeMirror-MathJax/issues/3).
 
-## Desktop editors
+### [Markdown Here](http://markdown-here.com/features.html#math-and-code) browser extension
+`$inline$`.  
+The documentation has a couple of `$\[display\]$` examples which work but AFAICT this is not officially intended; the author has mentioned the idea of supportting `$$display$$` in the future.  
+Markdown Here itself only recognizes the outer $...$ syntax; the inner `\[...\]` syntax works with the default configuration which is to render math via Google Charts API, but this default might change.
+
+## Desktop editors ##
 
 ### R Studio [R Markdown v2](http://rmarkdown.rstudio.com/#embedding-equations)
 Based on Pandoc.
@@ -395,10 +400,13 @@ Apparently anything MathJax would recognize — dollars, backslashes, some latex
 
 Qute is no longer developed, but I mention it fondly as its per-paragraph source/rendered toggling was one of the inspirations for Mathdown's in-place formatting and math rendering (the other was Emacs with preview-mode).
 
-## Mobile apps
+## Mobile apps ##
 
 ### [EQ Writer](http://www.eqeditor.com/writer/)
 Double backslashes (powered by MultiMarkdown).
+
+### Neutrinote
+`\\(inline\\)`, `\\[display\\]`, `$$display`.
 
 ## Testing ##
 
