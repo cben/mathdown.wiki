@@ -394,6 +394,11 @@ It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is t
 Not sure without trying (don't have a Mac).
 [`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if [`$inline$` is supported yet](https://twitter.com/search?q=typora%20math).
 
+### TODO: [LightPaper for Mac](https://github.com/ClockworkEngine/LightPaper-Support/issues/35)
+Not sure without trying (don't have a Mac).
+MathJax config suggests it might support `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`?
+There seems to be some spacing and/or markdown interaction, e.g. `$$ display $$` doesn't work?
+
 ### Emacs with [markdown-mode.el](http://jblevins.org/projects/markdown-mode/) with `markdown-enable-math` turned on
 Highlights (and doesn't parse as markdown) `$..$`, `$$..$$`, or `\[..\]`.  But that's all.
 
