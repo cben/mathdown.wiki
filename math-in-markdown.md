@@ -234,6 +234,9 @@ Also recognizes `\\\\(inline\\\\)` (yep, that's 4 backslashes) and `\\[display\\
 Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
 `\begin{foo}...\end{foo}` outside dollars also works.
 
+### Classeur.io
+By author of StackEdit.
+
 ### [SageMathCloud](https://plus.google.com/115360165819500279592/posts/NCsfZzjMDrD)
 Dollars and backslashes.
 Powered by MathJax (with printing powered by pandoc) so also recognizes stuff like `\begin{foo}...\end{foo}` outside math delimiters.
