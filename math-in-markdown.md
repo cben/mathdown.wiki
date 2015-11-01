@@ -390,6 +390,11 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 Dollars.  Conversion is Pandoc-powered.
 It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$display$$` followed by <kbd>Enter</kbd>.
 
+### [Mou](https://twitter.com/mou/status/301241251980779520?lang=en)
+`$$display$$` and `$$$inline$$$`.
+
+An older version [documented](https://twitter.com/mou/status/249846806370988032) `\\(inline\\)` and  `\\[display\\]` plus requirement to convert double backslashes to triple (`\\[\begin{vmatrix} ... \\\ ... \end{vmatrix}\\]`); don't know if that's still supported.
+
 ### TODO: Typora
 Not sure without trying (don't have a Mac).
 [`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if [`$inline$` is supported yet](https://twitter.com/search?q=typora%20math).
