@@ -280,10 +280,8 @@ There is also a shorthand — starting a code block with ```` ```math ```` will 
 
 The default math language in a Markua document is determined by the value of the `math` attribute which is set in the [metadata](https://leanpub.com/markua/read#settings); if unset it's latex.
 
-### Gitbook
-Math support not clearly documented.  Can come via https://github.com/GitbookIO/plugin-mathjax or https://github.com/GitbookIO/plugin-katex plugins, or possibly now builtin via kramed?
-
-In any case, uses kramdown-style double-duty `$$inline$$` (among other text) and `$$display$$` (alone in paragragh).
+### [Gitbook](https://help.gitbook.com/format/math.html)
+Supported via https://github.com/GitbookIO/plugin-mathjax or https://github.com/GitbookIO/plugin-katex plugins.  Both use kramdown-style double-duty `$$inline$$` (among other text) and `$$display$$` (alone in paragragh).
 I tried Gitbook's online editor and it seems to treat every line as a paragraph for the purpose of deciding what's display math; not sure if that's specific to the editor or the format.
 
 ### http://tex.s2cms.ru/page/
