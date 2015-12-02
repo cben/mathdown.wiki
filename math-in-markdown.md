@@ -38,7 +38,7 @@ Multiple syntaxes exist:
     Pro: doesn't interfere with escaping parens and brackets (introduced by MultiMarkdown for this reason).
     Con: non-standard, ugly.
 
- 4. Literal-based syntaxes.  Their upside is they are interpreted as literal text by engines that don't understand the syntax.  This avoids runaway misformatting due to `_` or `*`.  I'd say this backward compatibility is not that important for *converters* (if you have a math-rich document, you'll not be happy with a converter that merely doesn't choke on it, you want the math to actually render) but a considerable win for *editors*.
+ 4. Literal-based syntaxes.  Their upside is they are interpreted as literal text by engines that don't understand the syntax.  This avoids runaway misformatting due to `_` or `*`.  I'd say this backward compatibility is not that important for *converters* (if you have a math-rich document, you'll not be happy with a converter that merely doesn't choke on it, you wantconv the math to actually render) but a considerable win for *editors*.
 
  5. naked latex environment `\begin{foo}...\end{foo}`.
     Pro: simple way to include (almost) arbitrary raw latex.
@@ -149,6 +149,16 @@ Supports a unique nicer syntax for referencing equations:
     $$ \alpha = \beta $$        (a)
 
 (`\label` and `\eqref` also work)
+
+### [recommonmark](https://recommonmark.readthedocs.org/en/latest/auto_structify.html#math-formula) parser for Docutils and Sphinx
+
+`````
+```math
+display
+```
+`````
+
+and ``$ y=\sum_{i=1}^n g(x_i) $``
 
 ### [MathJax](http://docs.mathjax.org/en/latest/options/tex2jax.html)
 [Not a converter in itself but powers math in most online apps.]
