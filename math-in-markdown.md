@@ -152,13 +152,11 @@ Supports a unique nicer syntax for referencing equations:
 
 ### [recommonmark](https://recommonmark.readthedocs.org/en/latest/auto_structify.html#math-formula) parser for Docutils and Sphinx
 
-`````
-```math
-display
-```
-`````
+    ```math
+    display
+    ```
 
-and ``$ y=\sum_{i=1}^n g(x_i) $``
+and ```` ``$ y=\sum_{i=1}^n g(x_i) $`` ````
 
 ### [MathJax](http://docs.mathjax.org/en/latest/options/tex2jax.html)
 [Not a converter in itself but powers math in most online apps.]
