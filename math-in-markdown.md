@@ -427,7 +427,7 @@ Qute is no longer developed, but I mention it fondly as its per-paragraph source
 ### [EQ Writer](http://www.eqeditor.com/writer/)
 Double backslashes (powered by MultiMarkdown).
 
-### Neutrinote
+### [neutriNote](https://play.google.com/store/apps/details?id=com.appmindlab.nano)
 `\\(inline\\)`, `\\[display\\]`, `$$display`.
 
 ## Testing ##
