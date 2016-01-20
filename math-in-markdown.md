@@ -289,8 +289,22 @@ There is also a shorthand — starting a code block with ```` ```math ```` will 
 The default math language in a Markua document is determined by the value of the `math` attribute which is set in the [metadata](https://leanpub.com/markua/read#settings); if unset it's latex.
 
 ### [Gitbook](https://help.gitbook.com/format/math.html)
-Supported via https://github.com/GitbookIO/plugin-mathjax or https://github.com/GitbookIO/plugin-katex plugins.  Both use kramdown-style double-duty `$$inline$$` (among other text) and `$$display$$` (alone in paragragh).
-I tried Gitbook's online editor and it seems to treat every line as a paragraph for the purpose of deciding what's display math; not sure if that's specific to the editor or the format.
+Supported via https://github.com/GitbookIO/plugin-mathjax or https://github.com/GitbookIO/plugin-katex plugins.  Both use kramdown-style double-duty `$$inline$$` (among other text) and `$$display$$` (alone in paragragh), but the exact rule is [different](https://github.com/GitbookIO/plugin-mathjax/issues/15#issuecomment-153316788):
+
+> With GitBook, inline math are differentiated from block math using the first character, example:
+
+    Some inline math $$a = b$$
+
+    And a block of math:
+    $$
+    a = b
+    $$
+
+The [desktop GitBook editor](https://www.gitbook.com/editor) supports the same syntax.
+
+[At some point Gitbook's online editor didn't exactly match the rule — TODO: retest].
+
+
 
 ### http://tex.s2cms.ru/page/
 kramdown-style double dollars for both inline and display.
