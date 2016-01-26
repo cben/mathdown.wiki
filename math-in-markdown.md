@@ -213,15 +213,18 @@ Has unique syntax for display math with no closing delimiter:
 
 Lots of examples [here](http://www.aleacubase.com/cudalab/cudalab_usage-math_formatting_on_markdown.html).
 
-### Python-markdown with [Python-markdown-math extension](https://github.com/mitya57/python-markdown-math#math-delimiters)
-`\(inline\)`, `$$display$$`, `\[display\]`.  `$inline$`. 
+### Python-markdown with [various extensions](https://github.com/waylan/Python-Markdown/wiki/Third-Party-Extensions#math--latex)
+
+- https://github.com/mitya57/python-markdown-math: `\(inline\)`, `$$display$$`, `\[display\]`.  `$inline$`. 
 And some support for `\begin{foo}...\end{foo}`.
 `$inline$` disabled by default, but can be enabled by passing enable_dollar_delimiter=True in the extension configuration.
 
+- https://github.com/mayoff/python-markdown-mathjax: `$inline$`, `$$display$$`.  Implemented with very simplistic regexp, probably has bugs.
+
 ### Pelican with [`render_math` plugin](https://github.com/barrysteyn/pelican_plugin-render_math#markdown)
 
-`$inline$` as long as the closing `$` is not preceded by space;
-`$$display$$`; `\begin{foo}...\end{foo}`.
+`$inline$` as long as the closing `$` is not preceded by space; `$$display$$`; `\begin{foo}...\end{foo}`.
+Apparently this plugin only deals with rendering, you *also* need a Python-markdown extension to protect `_` etc in math from getting parsed as markdown — and the recognized syntaxes might not exactly match.
 
 ## Sites / Online Editors ##
 
@@ -407,8 +410,19 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 [markdown-preview-katex]: https://github.com/abejfehr/markdown-preview-katex/blob/master/LATEX.md#syntax
 
 ### [Texts.io](http://www.texts.io/support/0020/)
-Dollars.  Conversion is Pandoc-powered.
-It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$display$$` followed by <kbd>Enter</kbd>.
+It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$` followed by <kbd>Enter</kbd>.
+
+Defaults to Kramdown-style `$$inline$$` and
+```
+$$
+display
+$$
+```
+Has an option to
+
+
+.  Conversion is Pandoc-powered.
+
 
 ### [Mou](https://twitter.com/mou/status/301241251980779520?lang=en)
 `$$display$$` and `$$$inline$$$`.
