@@ -412,17 +412,15 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 ### [Texts.io](http://www.texts.io/support/0020/)
 It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$` followed by <kbd>Enter</kbd>.
 
-Defaults to Kramdown-style `$$inline$$` and
+Since version 1.2 defaults to Kramdown-style
 ```
 $$
 display
 $$
 ```
-Has an option to
+and `$$inline$$`; it's possible to configure to use the older `$inline$` style.  Not sure of exact criteria when `$$` is display vs inline.
 
-
-.  Conversion is Pandoc-powered.
-
+Conversions are generally Pandoc-powered.
 
 ### [Mou](https://twitter.com/mou/status/301241251980779520?lang=en)
 `$$display$$` and `$$$inline$$$`.
