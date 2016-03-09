@@ -38,7 +38,7 @@ Multiple syntaxes exist:
     Pro: doesn't interfere with escaping parens and brackets (introduced by MultiMarkdown for this reason).
     Con: non-standard, ugly.
 
- 4. Literal-based syntaxes.  Their upside is they are interpreted as literal text by engines that don't understand the syntax.  This avoids runaway misformatting due to `_` or `*`.  I'd say this backward compatibility is not that important for *converters* (if you have a math-rich document, you'll not be happy with a converter that merely doesn't choke on it, you wantconv the math to actually render) but a considerable win for *editors*.
+ 4. Literal-based syntaxes.  Their upside is they are interpreted as literal text by engines that don't understand the syntax.  This avoids runaway misformatting due to `_` or `*`.  I'd say this backward compatibility is not that important for *converters* (if you have a math-rich document, you'll not be happy with a converter that merely doesn't choke on it, you want the math to actually render) but a considerable win for *editors*.
 
  5. naked latex environment `\begin{foo}...\end{foo}`.
     Pro: simple way to include (almost) arbitrary raw latex.
