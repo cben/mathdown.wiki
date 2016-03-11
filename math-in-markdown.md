@@ -202,6 +202,20 @@ Also [supports but discourages](http://manual.softcover.io/book/softcover_markdo
 
 More importantly, the inner syntax is configurable (by passing alternative convertor) but **defaults to [AsciiMath](https://runarberg.github.io/ascii2mathml/), not TeX**!
 
+### Markdown-it with [markdown-it-katex](https://github.com/waylonflinn/markdown-it-katex) plugin
+This differs from the `markdown-it-math` plugin in that uses [KaTeX](https://khan.github.io/KaTeX/)
+for rendering, allowing it to work in browsers that don't support MathML (like Chrome).
+
+Supports the standard pandoc syntax:
+
+    $inline$
+
+    $$
+    display
+    $$
+
+based on [markdown-it-math](https://github.com/runarberg/markdown-it-math)
+
 ### [FSharp.Markdown library](http://tpetricek.github.io/FSharp.Formatting/sideextensions.html)
 `$inline$`, apparently also allows `$$inline$$`(?).
 Has unique syntax for display math with no closing delimiter:
