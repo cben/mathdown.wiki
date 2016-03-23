@@ -450,6 +450,11 @@ Not sure without trying (don't have a Mac).
 MathJax config suggests it might support `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`?
 There seems to be some spacing and/or markdown interaction, e.g. `$$ display $$` doesn't work?
 
+### [Marked 2](http://marked2app.com/help/MathJax.html) previewer
+Not an editor, just a live previewer refreshing every time you save.
+Defaults to MultiMarkdown's `\\(inline\\)`, `\\[display\\]`.
+Uses MathJax so [can be configured](http://marked2app.com/help/MathJax.html#additionalmathjaxconfiguration) to use other delimiters (and any other MathJax options).
+
 ### Emacs with [markdown-mode.el](http://jblevins.org/projects/markdown-mode/) with `markdown-enable-math` turned on
 Highlights (and doesn't parse as markdown) `$..$`, `$$..$$`, or `\[..\]`.  But that's all.
 
