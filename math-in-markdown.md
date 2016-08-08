@@ -495,7 +495,7 @@ although some entries are placeholders, and they don't go into much detail on th
 ### Dead
 #### notepag.es 
 `%%inline%%`, `$$display$$`.  
-https://web.archive.org/web/20110914060605/http://notepag.es/latexdemo, https://github.com/fivesixty/notepages/issues/22
+https://web.archive.org/web/20110914060605/http://notepag.es/latexdemo, https://github.com/fivesixty/notepages/issues/22, http://chris-spencer.co.uk/2011/03/11/notepag.es-a-markdown-and-LaTeX-notepad/
 
 ---
 
