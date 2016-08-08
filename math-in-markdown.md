@@ -9,7 +9,7 @@
 
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
-> TODO: [notepag.es](https://github.com/fivesixty/notepages) if it's up again; 
+> TODO: 
 > [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25); 
 > **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!; 
 > Laverna, gistdeck, [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support)
@@ -489,6 +489,13 @@ http://johnmacfarlane.net/babelmark2/?normalize=1&text=Inline%3A+%24dollar+%5Csq
 They mention every tool/site under the sun, e.g.
 http://www.dessci.com/en/products/mathtype/works_with.asp#!target=beegit
 although some entries are placeholders, and they don't go into much detail on the exact syntax.
+
+---
+
+### Dead
+#### notepag.es 
+`%%inline%%`, `$$display$$`.  
+https://web.archive.org/web/20110914060605/http://notepag.es/latexdemo, https://github.com/fivesixty/notepages/issues/22
 
 ---
 
