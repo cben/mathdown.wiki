@@ -366,10 +366,18 @@ Tries to recognize LaTeX without delimiters like Pandoc but not very robust: `\b
 
 All this only works when the delimiters & math are written on a single line, but I consider that [a bug](https://github.com/cben/CodeMirror-MathJax/issues/3).
 
+## Browser extensions ##
+
 ### [Markdown Here](http://markdown-here.com/features.html#math-and-code) browser extension
 `$inline$`.  
 The documentation has a couple of `$\[display\]$` examples which work but AFAICT this is not officially intended; the author has mentioned the idea of supportting `$$display$$` in the future.  
 Markdown Here itself only recognizes the outer $...$ syntax; the inner `\[...\]` syntax works with the default configuration which is to render math via Google Charts API, but this default might change.
+
+### [Markdown Preview Plus](https://github.com/volca/markdown-preview#math-syntax) chrome extension
+By default nothing.
+
+1. If "MathJax" option is enabled: `$$display$$`, `\\(inline\\)`, `\\[display\\]`, environments e.g. `\begin{equation}...\end{equation}`.
+2. Additionally if "LaTeX delimiters" is also enabled: `$inline$`, `\(inline\)`, `\\[display\\]`.
 
 ## Desktop editors ##
 
