@@ -12,7 +12,14 @@
 > TODO: 
 > [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25); 
 > **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!; 
-> Laverna, gistdeck, [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support)
+> Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);
+> [Bookdown](https://bookdown.org/yihui/bookdown/markdown-syntax.html#math-expressions);
+> [LaTeX `markdown` package](https://www.ctan.org/tex-archive/macros/generic/markdown);
+> https://www.npmjs.com/package/gulp-markdown-equations (?);
+> https://www.npmjs.com/package/markdown-it-katex;
+> https://www.npmjs.com/package/markdown-it-asciimath;
+> https://www.npmjs.com/package/markdown-it-simplemath;
+> https://www.npmjs.com/package/markdown-it-synapse-math
 
 ----
 
