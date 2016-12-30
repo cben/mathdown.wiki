@@ -296,7 +296,7 @@ Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]`
 [Markua](http://markua.com/) is a successor to Leanpub Flavored Markdown but published as a neutral spec; independent implementations are beginning e.g. https://github.com/dshafik/markua.
 
 [Inline math](https://leanpub.com/markua/read#math-span) is represented using `{math: mathml}...{/math: mathml}` and `{math: latex}math here too!{/math: latex}`.  
-There is also the `{$$}...{/$$}` shorthand which uses the default math language (see below).
+There is also the `{$$}...{/$$}` shorthand which uses the default math language (see below). In addition to this, there is `` `...`$ `` for latex.
 
 [Display math](https://leanpub.com/markua/read#math-blocks) is represented using `{math: latex}` or `{math: mathml}` attributes before a code block:
 
@@ -308,7 +308,7 @@ There is also the `{$$}...{/$$}` shorthand which uses the default math language 
     \left(\sum_{i=1}^n b_i^2\right)^{1/2}
     ```
 
-There is also a shorthand — starting a code block with ```` ```math ```` will use the default math language.
+There is also a shorthand — starting a code block with ```` ```math ```` will use the default math language. Additionally, ```` ```$ ```` will do the latex. 
 
 The default math language in a Markua document is determined by the value of the `math` attribute which is set in the [metadata](https://leanpub.com/markua/read#settings); if unset it's latex.
 
