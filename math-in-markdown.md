@@ -10,7 +10,6 @@
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
 > TODO: 
-> [Discourse plugin](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826/25); 
 > **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!; 
 > Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);
 > [Bookdown](https://bookdown.org/yihui/bookdown/markdown-syntax.html#math-expressions);
@@ -341,6 +340,9 @@ Dollars.  `$$display math$$` delimiters only recognized at start/end of line (ca
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.
 Uses KaTeX so fast but less math constructs are supported.
+
+### Discourse with [discourse-mathjax](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826) plugin
+`$inline$`, `$$display$$`, `\(inline\)`, `\[display\]`.
 
 ### [Instiki](https://golem.ph.utexas.edu/wiki/instiki/show/Syntax)
 `$inline$`, `$$display$$`, `\[display\]`.  The internal math syntax is [itex2MML — has some intentional differeces from TeX](https://golem.ph.utexas.edu/~distler/blog/itex2MMLcommands.html). 
