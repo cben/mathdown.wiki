@@ -462,7 +462,11 @@ Conversions are generally Pandoc-powered.
 
 An older version [documented](https://twitter.com/mou/status/249846806370988032) `\\(inline\\)` and  `\\[display\\]` plus requirement to convert double backslashes to triple (`\\[\begin{vmatrix} ... \\\ ... \end{vmatrix}\\]`); don't know if that's still supported.
 
-### TODO: Typora
+### Typora
+Typora has math support. Type `$inline$` for inline math or `$$display$$` for display math.
+One can also type `$$` followed by an Enter to open a math editor accepting LaTeX syntax. (more info on the project webpage https://typora.io/, features, Math Blocks).
+Tested under Linux.
+
 Not sure without trying (don't have a Mac).
 [`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if [`$inline$` is supported yet](https://twitter.com/search?q=typora%20math).
 
