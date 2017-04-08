@@ -19,7 +19,7 @@
 > https://www.npmjs.com/package/markdown-it-asciimath;
 > https://www.npmjs.com/package/markdown-it-simplemath;
 > https://www.npmjs.com/package/markdown-it-synapse-math
-
+> https://github.com/goessner/mdmath
 ----
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
