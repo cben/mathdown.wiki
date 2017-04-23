@@ -327,7 +327,16 @@ The [desktop GitBook editor](https://www.gitbook.com/editor) supports the same s
 
 [At some point Gitbook's online editor didn't exactly match the rule — TODO: retest].
 
+### [Gitlab](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#math)
 
+Literal-based with a novel twist: ``$`inline`$`` which decays in other implementations to the literal TeX source surrounded by dollars – nice!
+Display is blocks with `math` "language":
+
+    ```math
+    display
+    ```
+
+Rendered with KaTeX.
 
 ### http://tex.s2cms.ru/page/
 kramdown-style double dollars for both inline and display.
