@@ -112,6 +112,8 @@ As for math, it supports same dollar syntaxes as Pandoc, as well as literal-base
         \newcommand{\foo}{Foo}
         ```
 
+The [markdown renderer for Julia-language docstrings](https://docs.julialang.org/en/stable/manual/documentation/) similarly uses  ``` `` ``` for inline LaTeX equations and ``` ```math ``` for display-mode equations.
+
 ### [kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks)
 Rather clever single syntax: `$$ ... $$` is display math if alone in a paragraph, inline if on same line with other content; `$$\begin{foo}...\end{foo}$$` outputs raw `\begin{foo}...\end{foo}` without wrapping in math delimiters.
 
