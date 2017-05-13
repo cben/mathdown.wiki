@@ -283,6 +283,11 @@ Powered by MathJax (with printing powered by pandoc) so also recognizes stuff li
 The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
 In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.  [discussion](https://www.authorea.com/issues/5)
 
+### [Papeeria](http://blog.papeeria.com/2016/03/papeeria-news-mar-16-meet-latex-powered.html)
+
+Converted by pandoc, compiled by latex.
+`$inline$` and `$$display$$`.  `\begin{foo}...\end{foo}` outside dollars also works.
+
 ### [Penflip](https://www.penflip.com/blog/mathjax-integration)
 Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 
