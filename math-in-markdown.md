@@ -503,6 +503,9 @@ Tested under Linux.
 Not sure without trying (don't have a Mac).
 [`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if [`$inline$` is supported yet](https://twitter.com/search?q=typora%20math).
 
+### [Caret](https://caret.io/features)
+`$$inline$$`, `$$$ display $$$`.  Uses KaTeX.
+
 ### TODO: [LightPaper for Mac](https://github.com/ClockworkEngine/LightPaper-Support/issues/35)
 Not sure without trying (don't have a Mac).
 MathJax config suggests it might support `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`?
