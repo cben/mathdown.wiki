@@ -1,4 +1,5 @@
-# Survey of syntaxes for math in markdown #
+Survey of syntaxes for math in markdown
+=======================================
 
 > ### :pencil2: this is a wiki, everyone is welcome to contribute :pencil2:
 > [If you don't see an [Edit] button on top, you need to Sign in/up to Github.]
@@ -21,7 +22,6 @@
 > https://www.npmjs.com/package/markdown-it-synapse-math
 > https://github.com/goessner/mdmath
 > https://boostnote.io/
-> https://caret.io/features
 ----
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
@@ -56,7 +56,8 @@ Multiple syntaxes exist:
 TODO: arrange this by goals, not syntaxes.
 TODO: discuss macros.
 
-## Convertor Engines ##
+Convertor Engines
+-----------------
 
 ### reminder: LaTeX
 Just a reminder: LaTeX itself supports `$inline$`, `\(inline\)`, `$$display$$` ([deprecated](https://tex.stackexchange.com/questions/503/why-is-preferable-to)), `\[display\]`.
@@ -250,7 +251,8 @@ And some support for `\begin{foo}...\end{foo}`.
 `$inline$` as long as the closing `$` is not preceded by space; `$$display$$`; `\begin{foo}...\end{foo}`.
 Apparently this plugin only deals with rendering, you *also* need a Python-markdown extension to protect `_` etc in math from getting parsed as markdown — and the recognized syntaxes might not exactly match.
 
-## Sites / Online Editors ##
+Sites / Online Editors
+----------------------
 
 To a large degree these rely on one of the above converters for math support.
 
@@ -405,7 +407,8 @@ There is no display math (can use `\displaystyle` hack inside formula, but won't
 
 Has markdown export, uses `$$inline$$` syntax.
 
-## Browser extensions ##
+Browser extensions
+------------------
 
 ### [Markdown Here](http://markdown-here.com/features.html#math-and-code) browser extension
 `$inline$`.  
@@ -418,7 +421,8 @@ By default nothing.
 1. If "MathJax" option is enabled: `$$display$$`, `\\(inline\\)`, `\\[display\\]`, environments e.g. `\begin{equation}...\end{equation}`.
 2. Additionally if "LaTeX delimiters" is also enabled: `$inline$`, `\(inline\)`, `\\[display\\]`.
 
-## Desktop editors ##
+Desktop editors
+---------------
 
 ### R Studio [R Markdown v2](http://rmarkdown.rstudio.com/#embedding-equations)
 Based on Pandoc.
@@ -532,7 +536,8 @@ Apparently anything MathJax would recognize — dollars, backslashes, some latex
 
 Qute is no longer developed, but I mention it fondly as its per-paragraph source/rendered toggling was one of the inspirations for Mathdown's in-place formatting and math rendering (the other was Emacs with preview-mode).
 
-## Mobile apps ##
+Mobile apps
+-----------
 
 ### [EQ Writer](http://www.eqeditor.com/writer/)
 Double backslashes (powered by MultiMarkdown).
@@ -540,31 +545,17 @@ Double backslashes (powered by MultiMarkdown).
 ### [neutriNote](https://play.google.com/store/apps/details?id=com.appmindlab.nano)
 `\\(inline\\)`, `\\[display\\]`, `$$display`.
 
-## Testing ##
-
-Testing `It costs between $10 and $20.`:
-http://johnmacfarlane.net/babelmark2/?normalize=1&text=It+costs+between+%2410+and+%2420.
-Only Maruku (Math-Enabled) recognized it as math.
-
-Testing various syntaxes:
-http://johnmacfarlane.net/babelmark2/?normalize=1&text=Inline%3A+%24dollar+%5Csqrt%7Bx%7D%24%2C+%5C(single+backslash+%5Csqrt%7Bx%7D%5C)%2C+%5C%5C(double+backslash+%5Csqrt%7Bx%7D%5C%5C).%0A%0ADisplay%3A+%24%24double+dollar+%5Csqrt%7Bx%7D%24%24%2C+%5C%5Bsingle+backslash+%5Csqrt%7Bx%7D%5C%5D%2C+%5C%5C%5Bdouble+backslash+%5Csqrt%7Bx%7D%5C%5C%5D.%0A
-
-## See also MathType's "Works With..." database ##
-
-They mention every tool/site under the sun, e.g.
-http://www.dessci.com/en/products/mathtype/works_with.asp#!target=beegit
-although some entries are placeholders, and they don't go into much detail on the exact syntax.
-
 ---
 
 ### Dead
-#### notepag.es 
+#### notepag.es
 `%%inline%%`, `$$display$$`.  
 https://web.archive.org/web/20110914060605/http://notepag.es/latexdemo, https://github.com/fivesixty/notepages/issues/22, http://chris-spencer.co.uk/2011/03/11/notepag.es-a-markdown-and-LaTeX-notepad/
 
 ---
 
-## Appendix: summary table ##
+Appendix: summary table
+-----------------------
 
 <table style="text-align: center;">
   <caption></caption>
@@ -610,10 +601,35 @@ https://web.archive.org/web/20110914060605/http://notepag.es/latexdemo, https://
 
 ---
 
-## Appendix: notable non-markdown tools ##
+Appendix: notable non-markdown tools
+------------------------------------
 
   - [Jemdoc](http://jemdoc.jaboc.net/latex.html) (you probably want its [MathJax variant](https://github.com/wsshin/jemdoc_mathjax)): `$inline$` and `\(display\)`.
 
     > Yes, round brackets instead of square brackets---this is to avoid a conflict with ordinary square brackets that are escaped to avoid being a link.  Sorry.
 
   - [Mathflowy](https://github.com/thricedotted/mathflowy) chrome extension for math in Workflowy: `\(inline\)`, `\[display\]`.
+
+Appendix: Testing syntaxes
+--------------------------
+
+Testing `It costs between $10 and $20.`:
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=It+costs+between+%2410+and+%2420.
+Only Maruku (Math-Enabled) recognized it as math.
+
+Testing various syntaxes:
+http://johnmacfarlane.net/babelmark2/?normalize=1&text=Inline%3A+%24dollar+%5Csqrt%7Bx%7D%24%2C+%5C(single+backslash+%5Csqrt%7Bx%7D%5C)%2C+%5C%5C(double+backslash+%5Csqrt%7Bx%7D%5C%5C).%0A%0ADisplay%3A+%24%24double+dollar+%5Csqrt%7Bx%7D%24%24%2C+%5C%5Bsingle+backslash+%5Csqrt%7Bx%7D%5C%5D%2C+%5C%5C%5Bdouble+backslash+%5Csqrt%7Bx%7D%5C%5C%5D.%0A
+
+See also
+--------
+
+- MathType's "Works With..." database
+
+  They mention every tool/site under the sun, e.g.
+  http://www.dessci.com/en/products/mathtype/works_with.asp#!target=beegit
+  although some entries are placeholders, and they don't go into much detail on the exact syntax.
+
+- [MathOverflow: Tools for collaborative paper-writing](https://mathoverflow.net/questions/3044/tools-for-collaborative-paper-writing)
+
+- https://github.com/rhythmus/markdown-resources
+- https://github.com/mundimark/awesome-markdown
