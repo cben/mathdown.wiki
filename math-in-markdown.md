@@ -356,8 +356,8 @@ Dollars.  `$$display math$$` delimiters only recognized at start/end of line (ca
 (Need to choose "Enable LaTeX" from gear menu)
 
 ### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
-Only `$$inline$$` — yep, only inline math in double dollars.
-Uses KaTeX so fast but less math constructs are supported.
+Only `$$inline$$` — yep, only inline math in double dollars.  (can use `$$\displaystyle ...$$` workaround)
+Uses KaTeX.
 
 ### Discourse with [discourse-mathjax](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826) plugin
 `$inline$`, `$$display$$`, `\(inline\)`, `\[display\]`.
@@ -396,6 +396,14 @@ All this only works when the delimiters & math are written on a single line, but
 ### [Jupyter](http://jupyter-notebook.readthedocs.io/en/latest/examples/Notebook/Working%20With%20Markdown%20Cells.html) (previously: iPython Notebook)
 
 `$inline$`, `$$display$$`.
+
+### [Dropbox Paper](https://www.dropbox.com/help/paper/formatting#latex)
+It's WYSIWYG, but auto-formats when you type a lot of markdown syntaxes.
+To insert inline math type `$$` (becomes `$$|$$`), the formula, and press Enter (or move outside with cursor keys).  To edit, click, or select with arrow keys and press Enter (after editing press Enter again to render).
+
+There is no display math (can use `\displaystyle` hack inside formula, but won't get centered).  Uses KaTeX.
+
+Has markdown export, uses `$$inline$$` syntax.
 
 ## Browser extensions ##
 
