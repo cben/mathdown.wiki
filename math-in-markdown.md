@@ -428,6 +428,9 @@ Also supports raw MathML.
 Based on [pymarkups](http://pythonhosted.org//Markups/standard_markups.html#markdown-markup).
 `$inline$`, `\(inline\)`, `$$display$$`, `\[display\]` as well as `\begin{foo}...\end{foo}`.
 
+### [Moe](https://github.com/Moeditor/Moeditor/blob/cb5076e28644bde6a71b0572648ff8a2866a744c/views/main/CodeMirror/markdown_math.js#L450-L454)
+`$inline$` and `$$display$$`.
+
 ### [MacDown](http://macdown.uranusjr.com/features/)
 Uses Hoedown.  Math support is optional, has 2 modes:
 
@@ -492,6 +495,17 @@ Not sure without trying (don't have a Mac).
 Not sure without trying (don't have a Mac).
 MathJax config suggests it might support `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`?
 There seems to be some spacing and/or markdown interaction, e.g. `$$ display $$` doesn't work?
+
+### [Marp](https://github.com/yhatt/marp/blob/master/example.md#maths-typsetting) presentation editor
+`$inline$` and `$$display$$`.
+
+### [Deckset](https://docs.decksetapp.com/English.lproj/Formatting/08-formulas.html) presentation editor
+kramdown-style `$$inline$$` and
+```
+$$
+display
+$$
+```
 
 ### [Marked 2](http://marked2app.com/help/MathJax.html) previewer
 Not an editor, just a live previewer refreshing every time you save.
