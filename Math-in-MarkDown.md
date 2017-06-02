@@ -1,4 +1,4 @@
-Survey of syntaxes for math in markdown
+Survey of Syntax for Math in MarkDown
 =======================================
 
 > ### :pencil2: this is a wiki, everyone is welcome to contribute :pencil2:
