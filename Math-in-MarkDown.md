@@ -15,14 +15,14 @@ Survey of Syntax for Math in MarkDown
 > Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);
 > [Bookdown](https://bookdown.org/yihui/bookdown/markdown-syntax.html#math-expressions);
 > [LaTeX `markdown` package](https://www.ctan.org/tex-archive/macros/generic/markdown);
-> https://www.npmjs.com/package/gulp-markdown-equations (?);
-> https://www.npmjs.com/package/markdown-it-katex;
-> https://www.npmjs.com/package/markdown-it-asciimath;
-> https://www.npmjs.com/package/markdown-it-simplemath;
-> https://www.npmjs.com/package/markdown-it-synapse-math
-> https://github.com/goessner/mdmath
-> https://boostnote.io/
-> [MarkDownEdit](https://github.com/mike-ward/Markdown-Edit/).
+> https://www.npmjs.com/package/gulp-markdown-equations (?);  
+> https://www.npmjs.com/package/markdown-it-katex;  
+> https://www.npmjs.com/package/markdown-it-asciimath;  
+> https://www.npmjs.com/package/markdown-it-simplemath;  
+> https://www.npmjs.com/package/markdown-it-synapse-math  
+> https://github.com/goessner/mdmath  
+> https://boostnote.io/  
+> [MarkDownEdit](https://github.com/mike-ward/Markdown-Edit/).  
 ----
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
