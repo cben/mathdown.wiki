@@ -567,15 +567,11 @@ Appendix: summary table
     <tr> <th> <th colspan="4">LaTeX<th colspan="3">Escaped <th>“Smart”<br> <th rowspan="2">Naked<br>LaTeX
     <tr> <th> <th> <code>$</code> <th> <code>$$</code> <th> <code>\(</code> <th> <code>\[</code> <th> <code>\$</code> <th> <code>\\(</code> <th> <code>\\[</code> <th> <code>$$</code>
 <tbody>
-
     <tr><th style="font-weight: normal; font-style: italic;">Interactive notebooks
-
     <tr><th><a href="http://jupyter-notebook.readthedocs.io/en/latest/examples/Notebook/Working%20With%20Markdown%20Cells.html">Jupyter</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="https://plus.google.com/115360165819500279592/posts/NCsfZzjMDrD">SageMathCloud</a> <td> 💚 <td> 💚 <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf">RStudio</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔
-
     <tr><th style="font-weight: normal; font-style: italic;">Q&amp;A sites
-
     <tr><th><a href="http://mathoverflow.net/editing-help">MathOverflow</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="http://math.stackexchange.com/editing-help#latex">Math.SE</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="http://physics.stackexchange.com/editing-help#latex">Physics.SE</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
@@ -585,20 +581,15 @@ Appendix: summary table
     <tr><th><a href="http://electronics.stackexchange.com/editing-help#latex">Electronics.SE</a> <td> 💔 <td> 💚 <td> 💔 <td> 💔 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="http://crypto.stackexchange.com/editing-help#latex">Crypto.SE</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="http://stats.stackexchange.com/editing-help#latex">Stats.SE</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
-
     <tr><th style="font-weight: normal; font-style: italic;">IM/forums
-
     <tr><th><a href="http://blog.gitter.im/2014/09/16/maths-geeks-take-note/">Gitter</a> <td> 💔 <td> 💚<a href="#" title="Used for inline maths only">*</a> <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔
     <tr><th><a href="https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826">Discourse</a> <td> 💚 <td> 💚 <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
-
     <tr><th style="font-weight: normal; font-style: italic;">Converters
-
     <tr><th><a href="http://fletcher.github.io/MultiMarkdown-4/math.html">MultiMarkdown</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💚 <td> 💚 <td> 💔 <td> 💔
     <tr><th><a href="http://pandoc.org/MANUAL.html#math">Pandoc</a> <td> 💚 <td> 💚 <td> 💛 <td> 💛 <td> 💔 <td> 💛 <td> 💛 <td> 💔 <td> 💔
     <tr><th><a href="https://kramdown.gettalong.org/syntax.html#math-blocks">Kramdown</a> <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💚 <td> 💔
     <tr><th><a href="https://github.com/hoedown/hoedown/blob/master/test/Tests/Math.text">Hoedown</a> <td> 💛 <td> 💛 <td> 💔 <td> 💔 <td> 💔 <td> 💚 <td> 💚 <td> 💚 <td> 💔
     <tr><th><a href="https://github.com/bhollis/maruku/blob/master/docs/math.md">Maruku</a> <td> 💚 <td> 💚 <td> 💔 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔
-
     <tr> <td>&nbsp;
     <tr> <th> <th> <code>$</code> <th> <code>$$</code> <th> <code>\(</code> <th> <code>\[</code> <th> <code>\$</code> <th> <code>\\(</code> <th> <code>\\[</code> <th> <code>$$</code> <th>naked
 </table>
