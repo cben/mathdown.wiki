@@ -507,10 +507,10 @@ Not sure without trying (don't have a Mac).
 ### [Caret](https://caret.io/features)
 `$$inline$$`, `$$$ display $$$`.  Uses KaTeX.
 
-### TODO: [LightPaper for Mac](https://github.com/ClockworkEngine/LightPaper-Support/issues/35)
-Not sure without trying (don't have a Mac).
-MathJax config suggests it might support `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`?
-There seems to be some spacing and/or markdown interaction, e.g. `$$ display $$` doesn't work?
+### [LightPaper for Mac](http://lightpaper.42squares.in/)
+
+When Math Rendering enabled (using MathJax) it supports `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`. This editor allows you to add CSS and JS "script assets" and a callback that will be called
+on update, which allows you to drop in KaTeX and support other styles (e.g. [GitLab math]( https://github.com/analog-garage/gitlab-math-util))
 
 ### [Marp](https://github.com/yhatt/marp/blob/master/example.md#maths-typsetting) presentation editor
 `$inline$` and `$$display$$`.
