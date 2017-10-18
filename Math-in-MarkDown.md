@@ -392,6 +392,13 @@ Also ```` ```math ```` or ```` ```latex ```` or ```` ```katex ```` (all equivale
 
 `$inline$`, `$$display$$`.
 
+### [Writing](https://github.com/josephernest/writing)
+
+Help (Ctrl+Shift+H) documents `$inline$`, `$$display$$`.  Currently also supports `\\\\(inline\\\\)` and `\\[display\\]`, unclear if intentional.
+Supports `\begin{foo}...\end{foo}` outside math delimiters.
+
+Conversion/preview engine based on StackExchange's code.
+
 ### [Mathdown](https://mathdown.net/?doc=help) by yours truly
 Dollars and backslashes.
 Tries to recognize LaTeX without delimiters like Pandoc but not very robust: `\begin{foo}...\end{foo}`, `\[re]newcommand...}` (greedy till last `}` on the line).
