@@ -521,8 +521,8 @@ Not sure without trying (don't have a Mac).
 When Math Rendering enabled (using MathJax) it supports `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`. This editor allows you to add CSS and JS "script assets" and a callback that will be called
 on update, which allows you to drop in KaTeX and support other styles (e.g. [GitLab math]( https://github.com/analog-garage/gitlab-math-util))
 
-### [Marp](https://github.com/yhatt/marp/blob/master/example.md#maths-typsetting) presentation editor
-`$inline$` and `$$display$$`.
+### [Marp](https://github.com/yhatt/marp/blob/master/example.md#maths-typesetting) presentation editor
+`$inline$` and `$$display$$` (there must be no text on same line before/after display).
 
 ### [Deckset](https://docs.decksetapp.com/English.lproj/Formatting/08-formulas.html) presentation editor
 kramdown-style `$$inline$$` and
