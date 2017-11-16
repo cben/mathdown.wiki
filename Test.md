@@ -1,1 +1,1 @@
-l
+$$f(x) = \lambda e^{-\lambda x}$$
