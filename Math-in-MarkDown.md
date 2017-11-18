@@ -549,6 +549,26 @@ Apparently anything MathJax would recognize — dollars, backslashes, some latex
 
 Qute is no longer developed, but I mention it fondly as its per-paragraph source/rendered toggling was one of the inspirations for Mathdown's in-place formatting and math rendering (the other was Emacs with preview-mode).
 
+Mail clients
+------------
+
+### [MailMate](https://manual.mailmate-app.com/preferences#html-styling)
+
+[Untested: mailmate has "raw" and "markdown" modes; doc sounds like this syntax works in both but didn't check.]
+`````
+~~~asciimath
+((n(n+1))/2)^2
+~~~
+
+~~~texmath
+{\frac{n(n+1)}{2}}^2
+~~~
+`````
+(and `~~~math` shorthand if you only enable one of the syntaxes in preferences)
+
+Inline with double backticks: ``` ``a^2 + b^2 = c^2`` ```
+
+
 Mobile apps
 -----------
 
