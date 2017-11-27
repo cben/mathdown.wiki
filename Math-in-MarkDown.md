@@ -9,11 +9,11 @@ Survey of Syntax for Math in MarkDown
 > TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
 > TODO: 
-> **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!; 
-> Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);
-> [Bookdown](https://bookdown.org/yihui/bookdown/markdown-syntax.html#math-expressions);
-> [LaTeX `markdown` package](https://www.ctan.org/tex-archive/macros/generic/markdown);
-> https://www.npmjs.com/package/gulp-markdown-equations (?);  
+> **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!;    
+> Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);   
+> [Bookdown](https://bookdown.org/yihui/bookdown/markdown-syntax.html#math-expressions);   
+> [LaTeX `markdown` package](https://www.ctan.org/tex-archive/macros/generic/markdown);   
+> https://www.npmjs.com/package/gulp-markdown-equations (?);   
 > https://www.npmjs.com/package/markdown-it-katex;  
 > https://www.npmjs.com/package/markdown-it-asciimath;  
 > https://www.npmjs.com/package/markdown-it-simplemath;  
