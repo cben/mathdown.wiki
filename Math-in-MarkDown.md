@@ -17,8 +17,9 @@ Survey of Syntax for Math in MarkDown
 > https://www.npmjs.com/package/markdown-it-katex;  
 > https://www.npmjs.com/package/markdown-it-asciimath;  
 > https://www.npmjs.com/package/markdown-it-simplemath;  
-> https://www.npmjs.com/package/markdown-it-synapse-math;
-> https://github.com/goessner/mdmath;
+> https://www.npmjs.com/package/markdown-it-texmath;   
+> https://www.npmjs.com/package/markdown-it-synapse-math;   
+> https://github.com/goessner/mdmath;   
 > https://boostnote.io/;
 > [MarkDownEdit](https://github.com/mike-ward/Markdown-Edit/)
 ----
