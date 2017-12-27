@@ -56,7 +56,7 @@ Multiple syntaxes exist:
 TODO: arrange this by goals, not syntaxes.
 TODO: discuss macros.
 
-Convertor Engines
+Converter Engines
 -----------------
 
 ### reminder: LaTeX
@@ -201,6 +201,13 @@ Dollars. (although their MathJax config also allows `\(` and `\[`?)
 Single backslashes.  Supports labels, `\ref` and `\eqref`.
 
 Also [supports but discourages](http://manual.softcover.io/book/softcover_markdown#sec-terrible_math) Leanpub's `{$$}...{/$$}` syntax.
+
+### [Markdeep](https://casual-effects.com/markdeep/features.md.html#toc4)
+`$inline$`, requires consistent spaces (or punctuation) either outside or inside of the LaTeX dollar signs to distinguish them from regular text usage.
+`$$display$$` as well as `\begin{equation}...\end{equation}` and friends without dollars.  
+Uses MathJax, so supports `$\newcommand...$`.
+
+Mentions it also supports AsciiMath but unclear how (probably means you _could_ config MathJax to parse AsciiMath instead of TeX)?
 
 ### Markdown-it with [markdown-it-math](https://github.com/runarberg/markdown-it-math) plugin
 [Markdown-it](https://github.com/markdown-it/markdown-it) is JS CommonMark-compatible parser.  markdown-it-math supports configurable delimiters, with some the restriction that block delimiters must stand on their own line; the defaults are notably unique:
