@@ -356,9 +356,6 @@ Display is blocks with `math` "language":
 
 Rendered with KaTeX.
 
-### http://tex.s2cms.ru/page/
-kramdown-style double dollars for both inline and display.
-
 ### [Gingko](https://gingkoapp.com/faq#card364224844d1c4451ba000051)
 Dollars.  `$$display math$$` delimiters only recognized at start/end of line (can be combined with markdown constructs e.g. `> - $$quoted listed math$$` but not `text $$math$$.`).  Both kinds of math can be split across lines.
 
@@ -407,13 +404,19 @@ Supports `\begin{foo}...\end{foo}` outside math delimiters.
 
 Conversion/preview engine based on StackExchange's code.
 
+### [Upmath](https://upmath.me/)
+
+Only `$$...$$` syntax, display by default but can start math with `\inline` e.g. `$$\inline x^2$$`.
+
+Math is rendered on server, by [a real Tex Live](https://tex.s2cms.com/), so supports crazy stuff like tikz pictures!  Renders to sharp svg, no blurry images.
+
 ### [Mathdown](https://mathdown.net/?doc=help) by yours truly
 Dollars and backslashes.
 Tries to recognize LaTeX without delimiters like Pandoc but not very robust: `\begin{foo}...\end{foo}`, `\[re]newcommand...}` (greedy till last `}` on the line).
 
 All this only works when the delimiters & math are written on a single line, but I consider that [a bug](https://github.com/cben/CodeMirror-MathJax/issues/3).
 
-### [Jupyter](http://jupyter-notebook.readthedocs.io/en/latest/examples/Notebook/Working%20With%20Markdown%20Cells.html) (previously: iPython Notebook)
+### [Jupyter](http://jupyter-notebook.readthedocs.io/en/latest/examples/Notebook/Working%20With%20Markdown%20Cells.html) (previously: IPython Notebook)
 
 `$inline$`, `$$display$$`.
 
