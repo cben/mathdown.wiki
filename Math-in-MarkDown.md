@@ -525,6 +525,20 @@ Conversions are generally Pandoc-powered.
 
 An older version [documented](https://twitter.com/mou/status/249846806370988032) `\\(inline\\)` and  `\\[display\\]` plus requirement to convert double backslashes to triple (`\\[\begin{vmatrix} ... \\\ ... \end{vmatrix}\\]`); don't know if that's still supported.
 
+### Inkdrop with [math plugin](https://github.com/inkdropapp/inkdrop-math)
+`$inline$`,
+`````
+$$
+display
+$$
+`````
+and
+`````
+```math
+display
+```
+`````
+
 ### Typora
 Typora has math support. Type `$inline$` for inline math or `$$display$$` for display math.
 One can also type `$$` followed by an Enter to open a math editor accepting LaTeX syntax. (more info on the project webpage https://typora.io/, features, Math Blocks).
