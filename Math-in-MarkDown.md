@@ -275,14 +275,23 @@ Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one express
 Also recognizes `\\\\(inline\\\\)` (yep, that's 4 backslashes) and `\\[display\\]` but I'm not sure they're intentional.
 
 ### [Classeur.io](https://raw.githubusercontent.com/classeur/classeur/master/src/optional/markdownSample/markdownSample.md) by author of StackEdit.
-`$inline$`, `$$display$$`, `\\(inline\\)`, `\\[display\\]` — only the dollar forms are documented.  `$inline$` limited by heuristicts — apparently opening $ can't be followed by space, closing $ can't be preceded by space now followed by digit.  Other 3 syntaxes not limited in this way.  All 4 can span lines.  
+`$inline$`, `$$display$$`, `\\(inline\\)`, `\\[display\\]` — only the dollar forms are documented.  
+`$inline$` limited by heuristicts akin to pandoc — opening $ can't be followed by space, closing $ can't be preceded by space nor followed by digit.  Other 3 syntaxes not limited in this way.  All 4 can span lines.  
 Not rendered in editor (except for making delimiters grey), only in preview.
 
 Also support pandoc's standalone `^superscript^` and `~subscript~` syntaxes (these are also styled in the editor).
 
+Uses https://github.com/classeur/markdown-it-mathjax, markdown-it-sub, markdown-it-sup and [others](https://github.com/classeur/classeur/blob/master/package.json).
+
 ### [Marxi.co](http://marxi.co/#latex-expression)  (Based on Stackedit; uses SVG to store HTML with math in Evernote.)
 Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
 `\begin{foo}...\end{foo}` outside dollars also works.
+
+### [HackMD](https://hackmd.io/features?both#MathJax)
+`$inline$`, `$$display$$`, `\\(inline\\)`, `\\[display\\]` — only the dollar forms are documented in HackMD.  
+`$inline$` limited by heuristicts akin to pandoc — opening $ can't be followed by space, closing $ can't be preceded by space nor followed by digit.  Other 3 syntaxes not limited in this way.  All 4 can span lines.  
+
+AFAICT same syntax as Classeur because both use https://github.com/classeur/markdown-it-mathjax.
 
 ### [SageMathCloud](https://plus.google.com/115360165819500279592/posts/NCsfZzjMDrD)
 Dollars and backslashes.
