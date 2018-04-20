@@ -382,6 +382,11 @@ Uses KaTeX.
 
 Also supports [theorem-like environments](https://golem.ph.utexas.edu/wiki/instiki/show/Theorems) and references to numbered equations as `(eq:label)` or `\eqref{label}` and embedded SVG as `\begin{svg}<svg...</svg>\end{svg}`.  See https://golem.ph.utexas.edu/wiki/instiki/edit/Sandbox for details.
 
+### [MDwiki](http://dynalon.github.io/mdwiki/#!gimmicks.md)
+
+Math support has to be enabled by including `[gimmick: math]()` anywhere in the page.
+`\\(inline\\)` and `$$display$$`.
+
 ### [Logdown](http://logdown.com/demo)
 Literal-based syntax:
 
