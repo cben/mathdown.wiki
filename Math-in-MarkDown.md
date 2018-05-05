@@ -6,9 +6,8 @@ Survey of Syntax for Math in MarkDown
 
 ----
 
-> TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
+# Help needed: check and document these:
 
-> TODO: 
 > **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!;    
 > Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);   
 > [Bookdown](https://bookdown.org/yihui/bookdown/markdown-syntax.html#math-expressions);   
@@ -21,7 +20,14 @@ Survey of Syntax for Math in MarkDown
 > https://www.npmjs.com/package/markdown-it-synapse-math;   
 > https://github.com/goessner/mdmath;   
 > https://boostnote.io/;
-> [MarkDownEdit](https://github.com/mike-ward/Markdown-Edit/)
+> [MarkDownEdit](https://github.com/mike-ward/Markdown-dit/);
+> various [python-markdown extensions](https://github.com/Python-Markdown/markdown/wiki/Third-Party-Extensions#math--latex); https://facelessuser.github.io/pymdown-extensions/extensions/arithmatex/;
+> [Gitit](https://github.com/jgm/gitit/blob/master/README.markdown#adding-support-for-math);
+> Markdig; https://wyam.io/modules/markdown (based on Markdig);
+> [Ornate](https://szeiger.github.io/ornate-doc/math.html)
+
+TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
+
 ----
 
 It'd be nice if everybody could agree on the same syntax(es) to denote math fragments in Markdown; alas, as every extension to Markdown, it's a mess :-(
