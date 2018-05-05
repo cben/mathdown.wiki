@@ -6,7 +6,7 @@ Survey of Syntax for Math in MarkDown
 
 ----
 
-# Help needed: check and document these:
+### Help needed: check and document these:
 
 > **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!;    
 > Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);   
