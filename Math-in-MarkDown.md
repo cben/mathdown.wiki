@@ -264,6 +264,9 @@ And some support for `\begin{foo}...\end{foo}`.
 `$inline$` as long as the closing `$` is not preceded by space; `$$display$$`; `\begin{foo}...\end{foo}`.
 Apparently this plugin only deals with rendering, you *also* need a Python-markdown extension to protect `_` etc in math from getting parsed as markdown — and the recognized syntaxes might not exactly match.
 
+### [ReLaXed](https://github.com/RelaxedJS/ReLaXed/wiki/Features#equations)
+`\\(inline\\)`, `$$display$$`.
+
 Sites / Online Editors
 ----------------------
 
