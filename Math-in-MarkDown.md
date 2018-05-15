@@ -301,8 +301,8 @@ Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one express
 
 AFAICT same syntax as Classeur because both use https://github.com/classeur/markdown-it-mathjax.
 
-### [SageMathCloud](https://plus.google.com/115360165819500279592/posts/NCsfZzjMDrD)
-Dollars and backslashes.
+### [CoCalc (former SageMathCloud)](https://github.com/sagemathinc/cocalc/wiki/sagews#-question-i-want-to-annotate-my-worksheet-with-the-markdown-language-how-do-i-make-a-markdown-cell-inside-of-a-worksheet)
+`$inline$`, `$$display$$`.  Backslash syntaxes `\(inline\)`, `\[display\]` work too but not sure if documented.
 Powered by MathJax (with printing powered by pandoc) so also recognizes stuff like `\begin{foo}...\end{foo}` outside math delimiters.
 
 ### [Authorea](https://authorea.com)
