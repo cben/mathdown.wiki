@@ -464,6 +464,10 @@ By default nothing.
 1. If "MathJax" option is enabled: `$$display$$`, `\\(inline\\)`, `\\[display\\]`, environments e.g. `\begin{equation}...\end{equation}`.
 2. Additionally if "LaTeX delimiters" is also enabled: `$inline$`, `\(inline\)`, `\\[display\\]`.
 
+### [Markdown Viewer](https://github.com/simov/markdown-viewer#mathjax)
+Defaults off, need to enable "mathjax" option.  
+`$inline$` and `\(inline\)`, `$$display$$` and `\[display\]`.
+
 Desktop editors
 ---------------
 
