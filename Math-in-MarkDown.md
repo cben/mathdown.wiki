@@ -525,7 +525,7 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 [markdown-preview-katex]: https://github.com/abejfehr/markdown-preview-katex/blob/master/LATEX.md#syntax
 
 ### [Texts.io](http://www.texts.io/support/0020/)
-It's a semi-WISYWIG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$` followed by <kbd>Enter</kbd>.
+It's a semi-WYSIWYG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$` followed by <kbd>Enter</kbd>.
 
 Since version 1.2 defaults to Kramdown-style
 ```
