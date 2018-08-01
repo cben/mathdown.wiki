@@ -26,7 +26,8 @@ Help needed: check and document these:
 > [Gitit](https://github.com/jgm/gitit/blob/master/README.markdown#adding-support-for-math);
 > Markdig; https://wyam.io/modules/markdown (based on Markdig);
 > [Ornate](https://szeiger.github.io/ornate-doc/math.html);
-> [Marktext](https://github.com/marktext/marktext/pull/89)
+> [Marktext](https://github.com/marktext/marktext/pull/89);
+> [EME](https://github.com/egoist/eme)
 
 TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
