@@ -543,6 +543,10 @@ Conversions are generally Pandoc-powered.
 
 An older version [documented](https://twitter.com/mou/status/249846806370988032) `\\(inline\\)` and  `\\[display\\]` plus requirement to convert double backslashes to triple (`\\[\begin{vmatrix} ... \\\ ... \end{vmatrix}\\]`); don't know if that's still supported.
 
+### [Notepadqq](https://notepadqq.com/wp/2018/04/introducing-math-rendering-in-notepadqq-1-4/)
+Need to enable View -> Math Rendering option.  Supported in all modes, not only in markdown files.
+`$inline$`, `$$display$$`.
+
 ### Inkdrop with [math plugin](https://github.com/inkdropapp/inkdrop-math)
 `$inline$`,
 `````
