@@ -157,6 +157,15 @@ With `HOEDOWN_EXT_MATH` (`--math`), supports `\\(inline\\)`, `\\[display\\]`, an
 With `HOEDOWN_EXT_MATH_EXPLICIT` added (`--math --math-explicit`), also parses `$inline$` and double dollars become `$$always block$$`.
 [I might be wrong, has no docs]
 
+### [Scidown](https://github.com/Mandarancio/scidown#numbered-equation)
+Forked from Hoedown, code diverged a lot.
+`$inline$`, `$$display$$` and a syntax for numbered equation display:
+```
+@equation(id)
+x = \sum_{i=1}{N} i
+@/
+```
+
 ### [Maruku](https://github.com/bhollis/maruku/blob/master/docs/math.md)
 
 Off by default, math extension has to be [enabled](https://github.com/bhollis/maruku/blob/master/docs/math.md#enabling-the-extension).
