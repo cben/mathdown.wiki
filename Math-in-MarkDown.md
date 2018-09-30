@@ -330,6 +330,10 @@ Mixed: `\(inline, only on one line\)`, and `$$display, can be multi-line$$`.
 ### [Markx](https://markx.herokuapp.com)
 Dollars, double backslashes.
 
+### socrates.io
+`$$inline$$`, `$$$display$$$`.
+Suffers from [markdown-symbols-in-math bug](https://github.com/segmentio/socrates/issues/30).
+
 ### Beegit
 Undocumented but seems to support `\\(inline\\)`, `$$display$$`, `\\[display\\]` as well as `\begin{foo}...\end{foo}`.
 
