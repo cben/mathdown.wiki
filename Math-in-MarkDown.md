@@ -647,6 +647,11 @@ Double backslashes (powered by MultiMarkdown).
 ### [neutriNote](https://play.google.com/store/apps/details?id=com.appmindlab.nano)
 `\\(inline\\)`, `\\[display\\]`, `$$display`.
 
+### [Markor](https://github.com/gsantner/markor/search?q=delimiters)
+Need to enable (Settings -> Formats -> Markdown -> Math).
+
+`$inline$`, `$$display$$`.  Requires delimiters & formula to be on one line.  Uses KaTeX.
+
 ---
 
 ### Dead
