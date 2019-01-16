@@ -276,6 +276,21 @@ And some support for `\begin{foo}...\end{foo}`.
 `$inline$` as long as the closing `$` is not preceded by space; `$$display$$`; `\begin{foo}...\end{foo}`.
 Apparently this plugin only deals with rendering, you *also* need a Python-markdown extension to protect `_` etc in math from getting parsed as markdown — and the recognized syntaxes might not exactly match.
 
+### [Reveal.js](https://github.com/hakimel/reveal.js/#mathjax)
+
+Reveal.js by has MathJax support and markdown support.  To use them together, without bugs, put formula inside backticks:
+
+    `$inline$` and `\(inline\)`.
+
+    `$$display$$`
+    `\[display\]`
+
+Can customize MathJax config, so can be configured to use other delimiters and even AsciiMath.
+
+### [reveal-md](https://github.com/webpro/reveal-md)
+
+Same as Reveal.js — need to put math inside backticks.
+
 Sites / Online Editors
 ----------------------
 
@@ -455,6 +470,17 @@ All this only works when the delimiters & math are written on a single line, but
 ### [Jupyter](http://jupyter-notebook.readthedocs.io/en/latest/examples/Notebook/Working%20With%20Markdown%20Cells.html) (previously: IPython Notebook)
 
 `$inline$`, `$$display$$`.
+
+### [GitPitch.com](https://gitpitch.com/docs/rich-media-features/math-formulas/)
+
+Need to [activate MathJax](https://gitpitch.com/docs/rich-media-features/math-formulas/#mathjax-plugin-activation) in `PITCHME.yaml`.
+
+Based on Reveal.js, same syntax — put math inside backticks:
+
+    `$inline$` and `\(inline\)`.
+
+    `$$display$$`
+    `\[display\]`
 
 ### [Dropbox Paper](https://www.dropbox.com/help/paper/formatting#latex)
 It's WYSIWYG, but auto-formats when you type a lot of markdown syntaxes.
