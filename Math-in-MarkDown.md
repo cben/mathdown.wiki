@@ -263,6 +263,10 @@ Has unique syntax for display math with no closing delimiter:
 
 Lots of examples [here](http://www.aleacubase.com/cudalab/cudalab_usage-math_formatting_on_markdown.html).
 
+### https://github.com/jonschlinkert/remarkable with [remarkable-katex](https://github.com/bradhowes/remarkable-katex) plugin
+
+`$inline$` and `$$display$$`.
+
 ### Python-markdown with [various extensions](https://github.com/waylan/Python-Markdown/wiki/Third-Party-Extensions#math--latex)
 
 - https://github.com/mitya57/python-markdown-math: `\(inline\)`, `$$display$$`, `\[display\]`.  `$inline$`. 
@@ -550,7 +554,7 @@ Uses pandoc for export, so supports `$inline$` (with heuristic of no spaces on i
 
 The regular preview doesn't render math, but you can preview an individual formula by right-clicking it (Esc to close).  This only works for dollar(s)-delimited math, not the other syntaxes pandoc recognizes.
 
-### Remarkable
+### [Remarkable](https://github.com/jamiemcg/remarkable)
 Didn't find clear documentation of math support.
 [Changelog](https://remarkableapp.github.io/change_log.md) mentions pandoc-like `^superscript^`, `~subscript~` and new "MathJax support (slightly buggy)".
 It seems `$inline$`, `$$display$$` are the supported syntaxes.
@@ -563,6 +567,17 @@ All the above work equally in preview, HTML and PDF export and are not confused 
 
 [markdown-preview-plus]: https://github.com/Galadirith/markdown-preview-plus/blob/v1.4.0/LATEX.md#syntax
 [markdown-preview-katex]: https://github.com/abejfehr/markdown-preview-katex/blob/master/LATEX.md#syntax
+
+### ["markdown preview enhanced" plugins](https://shd101wyy.github.io/markdown-preview-enhanced/#/math) for [Atom](https://github.com/shd101wyy/markdown-preview-enhanced) and [VSCode](https://github.com/shd101wyy/vscode-markdown-preview-enhanced)
+
+Both powered by https://github.com/shd101wyy/mume which can use KaTeX or MathJax, with configurable delimiters.  Default:
+
+`$inline$`, `\(inline\)`.  
+`$$display$$`, `\[display\]` or literal block:
+
+    ```math
+    display
+    ```
 
 ### [Texts.io](http://www.texts.io/support/0020/)
 It's a semi-WYSIWYG editor: IIUC editing happens on a document model, which is then [exported](http://www.texts.io/support/0009/) back into markdown.  Most markdown syntaxes can be manually entered and are then [auto-converted](http://www.texts.io/support/0018/) into the internal model — including `$inline$` followed by <kbd>Space</kbd> and `$$` followed by <kbd>Enter</kbd>.
