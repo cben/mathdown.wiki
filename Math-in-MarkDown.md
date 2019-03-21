@@ -311,6 +311,13 @@ Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one express
 `\begin{foo}...\end{foo}` outside dollars also works.
 Also recognizes `\\\\(inline\\\\)` (yep, that's 4 backslashes) and `\\[display\\]` but I'm not sure they're intentional.
 
+### Dillinger.io
+`$$inline$$`.  
+Uses markdown-it-math library.  Apparently recognizes `$$$display$$$` but renders it in inline style as well; if real support for distinct inline vs display arrives, syntax may change.
+
+Also support pandoc's standalone `^superscript^` and `~subscript~` syntaxes (markdown-it-sub, markdown-it-sup libraries).
+
+
 ### [Classeur.io](https://raw.githubusercontent.com/classeur/classeur/master/src/optional/markdownSample/markdownSample.md) by author of StackEdit.
 `$inline$`, `$$display$$`, `\\(inline\\)`, `\\[display\\]` — only the dollar forms are documented.  
 `$inline$` limited by heuristicts akin to pandoc — opening $ can't be followed by space, closing $ can't be preceded by space nor followed by digit.  Other 3 syntaxes not limited in this way.  All 4 can span lines.  
