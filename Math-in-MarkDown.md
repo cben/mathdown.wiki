@@ -327,15 +327,18 @@ Also support pandoc's standalone `^superscript^` and `~subscript~` syntaxes (the
 
 Uses https://github.com/classeur/markdown-it-mathjax, markdown-it-sub, markdown-it-sup and [others](https://github.com/classeur/classeur/blob/master/package.json).
 
+### [CodiMD](https://demo.codimd.org/features?both#MathJax) and [HackMD](https://hackmd.io/features?both#MathJax)
+(open/proprietary forked from same codebase, explanation [here](https://github.com/hackmdio/codimd#hackmd-ce-became-codimd))
+
+`$inline$`, `$$display$$`, `\\(inline\\)`, `\\[display\\]` — only the dollar forms are documented.  
+`$inline$` limited by heuristicts akin to pandoc — opening $ can't be followed by space, closing $ can't be preceded by space nor followed by digit.  Other 3 syntaxes not limited in this way.  All 4 can span lines.  
+Also supports `\begin{foo}...\end{foo}`.
+
+Same syntax as Classeur because both use https://github.com/classeur/markdown-it-mathjax.
+
 ### [Marxi.co](http://marxi.co/#latex-expression)  (Based on Stackedit; uses SVG to store HTML with math in Evernote.)
 Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
 `\begin{foo}...\end{foo}` outside dollars also works.
-
-### [HackMD](https://hackmd.io/features?both#MathJax)
-`$inline$`, `$$display$$`, `\\(inline\\)`, `\\[display\\]` — only the dollar forms are documented in HackMD.  
-`$inline$` limited by heuristicts akin to pandoc — opening $ can't be followed by space, closing $ can't be preceded by space nor followed by digit.  Other 3 syntaxes not limited in this way.  All 4 can span lines.  
-
-AFAICT same syntax as Classeur because both use https://github.com/classeur/markdown-it-mathjax.
 
 ### [CoCalc (former SageMathCloud)](https://github.com/sagemathinc/cocalc/wiki/sagews#-question-i-want-to-annotate-my-worksheet-with-the-markdown-language-how-do-i-make-a-markdown-cell-inside-of-a-worksheet)
 `$inline$`, `$$display$$`.  Backslash syntaxes `\(inline\)`, `\[display\]` work too but not sure if documented.
