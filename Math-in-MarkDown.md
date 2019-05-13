@@ -295,6 +295,13 @@ Can customize MathJax config, so can be configured to use other delimiters and e
 
 Same as Reveal.js — need to put math inside backticks.
 
+### [mdBook](https://github.com/rust-lang-nursery/mdBook/blob/master/book-example/src/format/mathjax.md), "Like Gitbook but implemented in Rust"
+
+Optional support through MathJax, need to configure in book.toml.
+
+As of v0.2.3, "The usual delimiters MathJax uses are not yet supported", need double backslashes: `\\( inline \\)`, `\\[ display \\]`, "Hopefully this limitation will be lifted soon." — so **syntax is not stable yet**.
+I suspect it has the usual math-after-markdown bugs...
+
 Sites / Online Editors
 ----------------------
 
@@ -404,6 +411,8 @@ Supported via https://github.com/GitbookIO/plugin-mathjax or https://github.com/
 The [desktop GitBook editor](https://www.gitbook.com/editor) supports the same syntax.
 
 [At some point Gitbook's online editor didn't exactly match the rule — TODO: retest].
+
+### 
 
 ### [Gitlab](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#math)
 
