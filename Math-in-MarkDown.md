@@ -9,7 +9,7 @@ Survey of Syntax for Math in MarkDown
 Help needed: check and document these:
 --------------------------------------
 
-> **[Madoko](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/reference.html#sec-overview-of-madoko) - great new entrant**!;    
+> **[Madoko](https://www.youtube.com/watch?v=Aa-ustkfU4Y&feature=youtu.be) - great new entrant**!;    
 > Laverna; gistdeck; [Swipe.to](https://www.swipe.to/blog/smarter-markdown-slides#mathjax-support);   
 > [Bookdown](https://bookdown.org/yihui/bookdown/markdown-syntax.html#math-expressions);   
 > [LaTeX `markdown` package](https://www.ctan.org/tex-archive/macros/generic/markdown);   
