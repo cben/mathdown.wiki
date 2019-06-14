@@ -96,6 +96,11 @@ Recognizes `\begin{foo}...\end{foo}` and `\foo{...}` without any extra delimiter
 
 Also supports [free-standing sub/superscripts](http://johnmacfarlane.net/pandoc/README.html#superscripts-and-subscripts): `H~2~O is a liquid.  2^10^ is 1024.`
 
+### [Caoutchouc](https://github.com/corollari/caoutchouc)
+Uses a version of pandoc's markdown, extended with AsciiMath (text enclosed by `€...€` is treated as AsciiMath). It also allows embedding LaTeX straight into documents (the same way embedding direct html in markdown is supported), while html is not supported.
+
+Compiles to latex and it's intended use is scientific document writing. It was developed to be used as a replacement of LaTeX for document typesetting, instead of for use as a replacement of markdown.
+
 ### [Scholdoc](http://scholarlymarkdown.com/Scholarly-Markdown-Guide.html#math) fork of pandoc
 
 [Scholdoc](http://scholdoc.scholarlymarkdown.com/)/[ScholarlyMarkdown](http://scholarlymarkdown.com/) is notable as the most ambitious effort for science-friendly markdown, adding not just math but also numbered references, figures and other stuff.  Note: it's an experiment in progress, ["a stop-gap measure to quickly test out ideas"](https://news.ycombinator.com/item?id=9204352).
