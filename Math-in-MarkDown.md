@@ -27,7 +27,8 @@ Help needed: check and document these:
 > Markdig; https://wyam.io/modules/markdown (based on Markdig);
 > [Ornate](https://szeiger.github.io/ornate-doc/math.html);
 > [Marktext](https://github.com/marktext/marktext/pull/89);
-> [EME](https://github.com/egoist/eme)
+> [EME](https://github.com/egoist/eme);
+> b3log: https://github.com/b3log/solo/issues/12360, https://github.com/b3log/pipe/issues/134 (implemented, need to understand syntax)
 
 TODO: This is becoming useful as a cheatsheet => rearrange this page to be user-oriented before being developer-oriented.
 
