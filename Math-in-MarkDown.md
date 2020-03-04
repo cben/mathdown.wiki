@@ -667,6 +667,14 @@ display
 $$
 ```
 
+### [Slideas](https://www.slideas.app/documentation/math/)
+kramdown-style `$$inline$$` and
+```
+$$
+display
+$$
+```
+
 ### [Marked 2](http://marked2app.com/help/MathJax.html) previewer
 Not an editor, just a live previewer refreshing every time you save.
 Defaults to MultiMarkdown's `\\(inline\\)`, `\\[display\\]`.
