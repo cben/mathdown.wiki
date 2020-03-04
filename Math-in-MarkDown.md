@@ -667,7 +667,7 @@ display
 $$
 ```
 
-### [Slideas](https://www.slideas.app/documentation/math/)
+### [Slideas](https://www.slideas.app/documentation/math/) presentation editor
 kramdown-style `$$inline$$` and
 ```
 $$
