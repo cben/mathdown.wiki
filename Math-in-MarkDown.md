@@ -1,6 +1,8 @@
 Survey of Syntax for Math in MarkDown
 =======================================
 
+$\alpha$
+
 > ### :pencil2: this is a wiki, everyone is welcome to contribute :pencil2:
 > [If you don't see an [Edit] button on top, you need to Sign in/up to Github.]
 
