@@ -746,10 +746,11 @@ Appendix: summary table
     <tr> <th> <th colspan="4">LaTeX<th colspan="3">Escaped <th>“Smart”<br> <th rowspan="2">Naked<br>LaTeX
     <tr> <th> <th> <code>$</code> <th> <code>$$</code> <th> <code>\(</code> <th> <code>\[</code> <th> <code>\$</code> <th> <code>\\(</code> <th> <code>\\[</code> <th> <code>$$</code>
 <tbody>
-    <tr><th style="font-weight: normal; font-style: italic;">Interactive notebooks
+    <tr><th style="font-weight: normal; font-style: italic;">Editors/Notebooks
     <tr><th><a href="http://jupyter-notebook.readthedocs.io/en/latest/examples/Notebook/Working%20With%20Markdown%20Cells.html">Jupyter</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="https://plus.google.com/115360165819500279592/posts/NCsfZzjMDrD">SageMathCloud</a> <td> 💚 <td> 💚 <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf">RStudio</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔
+<tr><th><a href="https://github.com/goessner/mdmath">VSCode (via ext.)</a> <td> 💚 <td> 💚 <td> 💛 <td> 💛 <td> 💔 <td> 💔 <td> 💔 <td> 💛 <td> 💔
     <tr><th style="font-weight: normal; font-style: italic;">Q&amp;A sites
     <tr><th><a href="http://mathoverflow.net/editing-help">MathOverflow</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
     <tr><th><a href="http://math.stackexchange.com/editing-help#latex">Math.SE</a> <td> 💚 <td> 💚 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💔 <td> 💛
