@@ -642,13 +642,13 @@ display
 ```
 `````
 
-### Typora
-Typora has math support. Type `$inline$` for inline math or `$$display$$` for display math.
-One can also type `$$` followed by an Enter to open a math editor accepting LaTeX syntax. (more info on the project webpage https://typora.io/, features, Math Blocks).
-Tested under Linux.
+### [Typora](https://typora.io)
 
-Not sure without trying (don't have a Mac).
-[`$$` opens display math block](https://twitter.com/Typora/status/560811438332080128) and from [the in-place formatting goals](https://abnerlee.github.io/typora/2015/03/11/why-typora/) I *suppose* you can just type `$$math$$` without any mouse clicks and it will render, but not sure.  Also unclear if [`$inline$` is supported yet](https://twitter.com/search?q=typora%20math).
+Typora has math support (see [Math and Academic Functions](https://support.typora.io/Math/#math-block-display-math)). Both `$inline$` and `$$inline$$` would introduce inline math (according to the DOM, tested under Linux and macOS.). One would need to type `$$` followed by an Enter for display math.
+
+`$inline$` could be enabled in the preference panel (default off), Typora also [support](https://support.typora.io/Math/#chemistry-expressions) [mhchem](https://mhchem.github.io/MathJax-mhchem/) for chemistry expressions.
+
+MathJax syntax is supported (tested on macOS).
 
 ### [Caret](https://caret.io/features)
 `$$inline$$`, `$$$ display $$$`.  Uses KaTeX.
