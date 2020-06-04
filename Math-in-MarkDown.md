@@ -542,6 +542,10 @@ Defaults off, need to enable "mathjax" option.
 Desktop editors
 ---------------
 
+### [Panwriter](https://github.com/mb21/panwriter/#markdown-syntax)
+`$inline$`, `$$display$$`, `H~2~O` subscripts, `2^10^` superscripts.
+Preview powered by markdown-it with plugins, export by Pandoc.
+
 ### R Studio [R Markdown v2](http://rmarkdown.rstudio.com/#embedding-equations)
 Based on Pandoc.
 `$inline$` (without space between the $s and the math), `$$ display $$`.
