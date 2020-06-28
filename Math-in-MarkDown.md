@@ -195,6 +195,22 @@ Supports a unique nicer syntax for referencing equations:
 
 and ```` ``$ y=\sum_{i=1}^n g(x_i) $`` ````
 
+### [MyST](https://myst-parser.readthedocs.io/en/latest/using/syntax.html) parser for Docutils and Sphinx
+
+    $$
+    display
+    $$
+
+and `$inline$`.
+
+Also supports generic syntax for any reStructuredText directive/role, so:
+
+    ```{math}
+    display
+    ```
+
+and `` {math}`inline` `` work [as well](https://github.com/executablebooks/MyST-Parser/pull/17/files).
+
 ### [MathJax](http://docs.mathjax.org/en/latest/options/tex2jax.html)
 [Not a converter in itself but powers math in most online apps.]
 
