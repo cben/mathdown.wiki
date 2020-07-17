@@ -375,6 +375,9 @@ Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one express
 `$inline$`, `$$display$$`.  Backslash syntaxes `\(inline\)`, `\[display\]` work too but not sure if documented.
 Powered by MathJax (with printing powered by pandoc) so also recognizes stuff like `\begin{foo}...\end{foo}` outside math delimiters.
 
+### [Google Collaboratory](https://colab.research.google.com/notebooks/markdown_guide.ipynb#scrollTo=tPqPXAKKkzaM)
+`$inline$`, `$$display$$`.
+
 ### [Authorea](https://authorea.com)
 The site supports (via pandoc) multiple input formats from AsciiDoc to Texile.
 In markdown it uses single backslash: `\(inline\)` and  `\[display\]`.  [discussion](https://www.authorea.com/issues/5)
