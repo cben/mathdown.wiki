@@ -676,7 +676,7 @@ MathJax syntax is supported (tested on macOS).
 ### [Caret](https://caret.io/features)
 `$$inline$$`, `$$$ display $$$`.  Uses KaTeX.
 
-### [LightPaper for Mac](http://lightpaper.42squares.in/)
+### [LightPaper for Mac](https://getlightpaper.com)
 
 When Math Rendering enabled (using MathJax) it supports `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`. This editor allows you to add CSS and JS "script assets" and a callback that will be called
 on update, which allows you to drop in KaTeX and support other styles (e.g. [GitLab math]( https://github.com/analog-garage/gitlab-math-util))
