@@ -28,7 +28,6 @@ Help needed: check and document these:
 > [Gitit](https://github.com/jgm/gitit/blob/master/README.markdown#adding-support-for-math);
 > Markdig; https://wyam.io/modules/markdown (based on Markdig);
 > [Ornate](https://szeiger.github.io/ornate-doc/math.html);
-> [Marktext](https://github.com/marktext/marktext/pull/89);
 > [EME](https://github.com/egoist/eme);
 > b3log: https://github.com/b3log/solo/issues/12360, https://github.com/b3log/pipe/issues/134 (implemented, need to understand syntax)
 
@@ -611,6 +610,25 @@ It seems `$inline$`, `$$display$$` are the supported syntaxes.
 All the above work equally in preview, HTML and PDF export and are not confused by chars significant to markdown (like `*`) inside the math.
 
 `\\[display\\]` and `\begin{foo}...\end{foo}` also work (preview and export) but content that look like markdown markup breaks the rendering — I suppose these are incidental side effect of MathJax running on the full output. (I'll report the issue)
+
+### [Mark Text](https://github.com/marktext/marktext/blob/master/docs/MARKDOWN_SYNTAX.md#math-formulas)
+
+The file syntaxes recognized are:
+
+`$inline$` and
+```
+$$
+display
+$$
+```
+
+- In preferences -> Markdown, there is a "GitLab compatibility" option that adds partial support for GitLab syntaxes (as of 2021-02, fenced  ```` ```math ```` blocks supported but `` $`inline`$ `` not yet. https://github.com/marktext/marktext/issues/954)
+
+- In preferences -> Markdown, can also enable support for pandoc subscript `H~2~O` & superscript `1^st^` syntax, and pandoc `[^1]` footnote syntax.
+
+However, when editing the behavior is more complex structured editor...  Typing on a blank line $$<kbd>Enter</kbd> is enough to create a display math block; but after that, it becomes impossible to manipulate the `$$` delimiters — cursor can be either on a different line or inside the delimiters :-/  
+
+Can always use View->Source Code Mode menu to switch to markdown source & back into structured mode.
 
 ### Atom with [markdown-preview-plus][] / [markdown-preview-katex][] plugins
 `$inline$`, `$$display$$`, `\[display\]`.
