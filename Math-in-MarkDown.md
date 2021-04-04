@@ -456,9 +456,16 @@ Dollars.  `$$display math$$` delimiters only recognized at start/end of line (ca
 
 (Need to choose "Enable LaTeX" from gear menu)
 
-### [Gitter](http://blog.gitter.im/maths-geeks-take-note/)
+### [Gitter chat](http://blog.gitter.im/maths-geeks-take-note/)
 Only `$$inline$$` — yep, only inline math in double dollars.  (can use `$$\displaystyle ...$$` workaround)
 Uses KaTeX.
+
+### [Zulip chat](https://zulip.com/help/format-your-message-using-markdown#latex)
+`$$inline$$` and fenced block for display:
+
+    ``` math
+    Displayed
+    ```
 
 ### Discourse with [discourse-mathjax](https://meta.discourse.org/t/mathjax-plugin-supports-math-notation-using-latex/12826) plugin
 `$inline$`, `$$display$$`, `\(inline\)`, `\[display\]`.
