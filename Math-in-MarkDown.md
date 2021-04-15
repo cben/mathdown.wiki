@@ -698,14 +698,16 @@ Typora has math support (see [Math and Academic Functions](https://support.typor
 
 MathJax syntax is supported (tested on macOS).
 
-### [Obsidian.md](https://github.com/obsidianmd/obsidian-docs/blob/master/en/How to/Format your notes.md#math)
-`$inline$`, `$$display$$`.  Uses MathJax.
+### [Caret](https://caret.io/)
+`$$inline$$`, `$$$ display $$$`.  Uses KaTeX.  Renders math inside the editor.
+
+### [Obsidian.md](https://github.com/obsidianmd/obsidian-docs/blob/master/en/How%20to/Format%20your%20notes.md#math)
+`$inline$` with some undocumented heuristics — apparently opening `$` must not be followed by space, closing `$` must not be preceded by space nor followed by a digit.  
+`$$display$$`.  
+Uses MathJax.
 
 ### [Nota.md](https://nota.md/docs/markup-cheatsheet.html)
 `$inline$`, `$$display$$`.
-
-### [Caret](https://caret.io/)
-`$$inline$$`, `$$$ display $$$`.  Uses KaTeX.  Renders math inside the editor.
 
 ### [LightPaper for Mac](https://getlightpaper.com)
 
