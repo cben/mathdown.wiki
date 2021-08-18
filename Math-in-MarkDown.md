@@ -643,6 +643,13 @@ Can always use View->Source Code Mode menu to switch to markdown source & back i
 [markdown-preview-plus]: https://github.com/Galadirith/markdown-preview-plus/blob/v1.4.0/LATEX.md#syntax
 [markdown-preview-katex]: https://github.com/abejfehr/markdown-preview-katex/blob/master/LATEX.md#syntax
 
+### [VSCode builtin markdown preview](https://code.visualstudio.com/updates/v1_58#_math-formula-rendering-in-the-markdown-preview)
+`$inline$` (if not preceded nor followed by digit or ascii letter).  
+`$$display$$`.  
+
+Dollars can be escaped `\$` to disable math meaning, and to include a dollar inside: `$\frac{\$30}{\text{month}}$`.  
+Uses KaTeX.
+
 ### ["markdown preview enhanced" plugins](https://shd101wyy.github.io/markdown-preview-enhanced/#/math) for [Atom](https://github.com/shd101wyy/markdown-preview-enhanced) and [VSCode](https://github.com/shd101wyy/vscode-markdown-preview-enhanced)
 
 Both powered by https://github.com/shd101wyy/mume which can use KaTeX or MathJax, with configurable delimiters.  Default:
