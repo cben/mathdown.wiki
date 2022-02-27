@@ -716,6 +716,14 @@ Uses MathJax.
 ### [Nota.md](https://nota.md/docs/markup-cheatsheet.html)
 `$inline$`, `$$display$$`.
 
+### [Supernotes](https://docs.supernotes.app/en/articles/3063489-maths-equations)
+`$inline$`,
+```
+$$
+display
+$$
+```
+
 ### [LightPaper for Mac](https://getlightpaper.com)
 
 When Math Rendering enabled (using MathJax) it supports `$inline$`, `\(inline\)`, `$$display$$` and `\[display\]`. This editor allows you to add CSS and JS "script assets" and a callback that will be called
