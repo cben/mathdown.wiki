@@ -336,6 +336,36 @@ To a large degree these rely on one of the above converters for math support.
 
   * [Electrical Engineering.SE](https://electronics.stackexchange.com/editing-help#LaTeX) has a weird exception: single `$` does not delimit inline math, `\$...\$` does!?!  (`$$display$$` works as usual.)
 
+### [Github](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)
+
+Supports both literal-based and TeX-like syntax.
+
+The inline literal was copied from GitLab's innovative choice: ``$`inline`$`` + display with `math` "language":
+
+    ```math
+    display
+    ```
+
+TeX style supports `$inline$` with some undocumented heuristics (`$10 to $20` is interpretted as plain text) and `$$display$$`.  
+Apperently the heuristics detect presence of valid math on line-by-line basis?
+
+Rendered with MathJax.
+
+### [Gitlab](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#math)
+
+Gitlab invented literal-based syntax with a novel twist: ``$`inline`$`` which decays in other implementations to the literal TeX source surrounded by dollars – nice!  
+The great benefit is any existing parser already knows to ignore active markdown chars like `_` inside, avoiding the frequent bugs when people hack in dollars support.  You can actually correctly render this style in post-processing, without touching a parser at all :sparkling_heart: 
+
+Display is blocks with `math` "language":
+
+    ```math
+    display
+    ```
+
+Later (fully enabled v15.8), I suppose following GitHub, they added `$inline$` (with undocumented heuristics, slightly different from GitHub!) and `$$display$$` support as well.
+
+Rendered with KaTeX.
+
 ### [Stackedit](https://stackedit.io/#mathjax)
 Dollars.  Smart enough to parse `$y = x^2 \hbox{ when $x > 2$}$.` as one expression.
 `\begin{foo}...\end{foo}` outside dollars also works.
@@ -437,19 +467,6 @@ Supported via https://github.com/GitbookIO/plugin-mathjax or https://github.com/
 The [desktop GitBook editor](https://www.gitbook.com/editor) supports the same syntax.
 
 [At some point Gitbook's online editor didn't exactly match the rule — TODO: retest].
-
-### 
-
-### [Gitlab](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#math)
-
-Literal-based with a novel twist: ``$`inline`$`` which decays in other implementations to the literal TeX source surrounded by dollars – nice!
-Display is blocks with `math` "language":
-
-    ```math
-    display
-    ```
-
-Rendered with KaTeX.
 
 ### [Gingko](https://gingkoapp.com/faq#card364224844d1c4451ba000051)
 Dollars.  `$$display math$$` delimiters only recognized at start/end of line (can be combined with markdown constructs e.g. `> - $$quoted listed math$$` but not `text $$math$$.`).  Both kinds of math can be split across lines.
