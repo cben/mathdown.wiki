@@ -295,6 +295,16 @@ These plugins differ in that the dollar delimiters follow the same heuristics fo
     $$ dollars included in block math $$
     $$$
 
+If used with the [<la-tex> custom element](https://github.com/runarberg/temml-custom-element) this also allws macros to be defined in a preample:
+
+    $$ preample
+    \def\P{\mathbb{P}}
+    $$
+
+which will render HTML as:
+
+    <la-tex-preample>\def\P{\mathbb{P}}</la-tex-perample>
+
 The default behavior of the inner syntax is to wrap it html escaped it inside either a `<la-tex>` or a `<math-up>` custom element, depending on which is registered on the page, just like how code is wrapped in a `<code>` and `<pre><code>`.
 
 ### [FSharp.Markdown library](http://tpetricek.github.io/FSharp.Formatting/sideextensions.html)
