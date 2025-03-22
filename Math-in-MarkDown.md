@@ -251,17 +251,21 @@ Uses MathJax, so supports `$\newcommand...$`.
 Mentions it also supports AsciiMath but unclear how (probably means you _could_ config MathJax to parse AsciiMath instead of TeX)?
 
 ### Markdown-it with [markdown-it-math](https://github.com/runarberg/markdown-it-math) plugin
-[Markdown-it](https://github.com/markdown-it/markdown-it) is JS CommonMark-compatible parser.  markdown-it-math supports configurable delimiters, with some the restriction that block delimiters must stand on their own line; the defaults are notably unique:
+[Markdown-it](https://github.com/markdown-it/markdown-it) is JS CommonMark-compatible parser.  markdown-it-math supports configurable delimiters:
 
-    $$inline$$
+    $inline$
 
-    $$$
+    $$
     display
-    $$$
+    $$
 
-More importantly, the inner syntax is configurable (by passing alternative convertor) but **defaults to [AsciiMath](https://runarberg.github.io/ascii2mathml/), not TeX**!
+Block delimiters and the expression can be on the same line:
 
-### Markdown-it with [markdown-it-katex](https://github.com/waylonflinn/markdown-it-katex) plugin
+    $$ Also display $$
+
+More importantly, the inner syntax is configurable (by passing alternative convertor) but **defaults to a dialect of [AsciiMath](https://mathup.xyz), not TeX**!
+
+### Markdown-it with [markdown-it-katex](https://github.com/waylonflinn/markdown-it-katex) or [@mdit/plugin-katex] plugin
 This differs from the `markdown-it-math` plugin in that uses [KaTeX](https://khan.github.io/KaTeX/)
 for rendering, allowing it to work in browsers that don't support MathML (like Chrome).
 
@@ -274,6 +278,24 @@ Supports the standard pandoc syntax:
     $$
 
 based on [markdown-it-math](https://github.com/runarberg/markdown-it-math)
+
+### Markdown-it with [markdown-it-mathblock](https://github.com/runarberg/markdown-it-mathblock) and [markdown-it-mathspan](https://github.com/runarberg/markdown-it-mathspan) plugins
+
+These plugins differ in that the dollar delimiters follow the same heuristics for inline math as backticks do for code spans and 
+
+    $inline math$
+    $$also inline $ math$$
+    $$ $also$inline$math $$
+
+    $$ optiona info string
+    block math
+    $$
+
+    $$$
+    $$ dollars included in block math $$
+    $$$
+
+The default behavior of the inner syntax is to wrap it html escaped it inside either a `<la-tex>` or a `<math-up>` custom element, depending on which is registered on the page, just like how code is wrapped in a `<code>` and `<pre><code>`.
 
 ### [FSharp.Markdown library](http://tpetricek.github.io/FSharp.Formatting/sideextensions.html)
 `$inline$`, apparently also allows `$$inline$$`(?).
