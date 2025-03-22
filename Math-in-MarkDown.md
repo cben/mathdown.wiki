@@ -284,18 +284,13 @@ based on [markdown-it-math](https://github.com/runarberg/markdown-it-math)
 These plugins differ in that the dollar delimiters follow the same heuristics for inline math as backticks do for code spans and 
 
     $inline math$
-    $$also inline $ math$$
-    $$ $also$inline$math $$
+    $$ Also inline math $$
 
-    $$ optiona info string
+    $$ optional info string
     block math
     $$
 
-    $$$
-    $$ dollars included in block math $$
-    $$$
-
-If used with the [<la-tex> custom element](https://github.com/runarberg/temml-custom-element) this also allws macros to be defined in a preample:
+If used with the [<la-tex> custom element](https://github.com/runarberg/temml-custom-element) this also allwos macros to be defined in a preample:
 
     $$ preample
     \def\P{\mathbb{P}}
@@ -304,8 +299,6 @@ If used with the [<la-tex> custom element](https://github.com/runarberg/temml-cu
 which will render HTML as:
 
     <la-tex-preample>\def\P{\mathbb{P}}</la-tex-perample>
-
-The default behavior of the inner syntax is to wrap it html escaped it inside either a `<la-tex>` or a `<math-up>` custom element, depending on which is registered on the page, just like how code is wrapped in a `<code>` and `<pre><code>`.
 
 ### [FSharp.Markdown library](http://tpetricek.github.io/FSharp.Formatting/sideextensions.html)
 `$inline$`, apparently also allows `$$inline$$`(?).
